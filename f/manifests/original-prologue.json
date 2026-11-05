@@ -1,0 +1,48 @@
+{
+  "environment": "environment.json",
+  "media": "inputs.json",
+  "settings": {
+    "cpu_cache": "full",
+    "other_options": "registered core defaults",
+    "host_input": "libretro joypad bitmask"
+  },
+  "operations": [
+    {
+      "frames": 3600,
+      "mask": 0
+    },
+    {
+      "frames": 5,
+      "mask": 8
+    },
+    {
+      "frames": 90,
+      "mask": 0
+    },
+    {
+      "frames": 5,
+      "mask": 1
+    },
+    {
+      "frames": 780,
+      "mask": 0
+    }
+  ],
+  "observed": "Title, Start menu, prologue flame background and prologue heading",
+  "states": {
+    "frame3600": "50feaafb075f5cf3c0c2977f142d0aa64057909422f006b58764c684898002b3",
+    "prologue600": "4a37dd18f6a04219809c31d9233405b46faa6ba482eefdb469874b1b71e6726d",
+    "advance-a": "f1cbfd541efe74fa69863cb170fa4d49457d23d83fbd88009f6fc54a79b295f3",
+    "advance-b": "f1cbfd541efe74fa69863cb170fa4d49457d23d83fbd88009f6fc54a79b295f3"
+  },
+  "replay_120_frames": {
+    "different_state_fields": [],
+    "same_screenshot": true
+  },
+  "limits": [
+    "Original media only; fast-forward and battle skip are not implemented.",
+    "Full cache is a diagnostic setting, not proven necessary.",
+    "Initial black captures were transitional; not evidence of an original-game freeze.",
+    "Android acceptance remains pending."
+  ]
+}

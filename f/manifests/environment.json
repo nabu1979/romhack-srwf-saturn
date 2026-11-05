@@ -1,0 +1,21 @@
+{
+  "user_target": "Android RetroArch / Beetle Saturn",
+  "probe_platform": "Linux x86_64 libretro host",
+  "core_version": "Beetle Saturn v1.32.1",
+  "core_sha256": "a9d351a7fa7e14eee80dfac012bcf0a282c798ea7c0da82f1ba85434168b5610",
+  "bios": {
+    "name": "sega_101.bin",
+    "bytes": 524288,
+    "md5": "85ec9ca47d8f6807718151cbcca8b964",
+    "sha256": "dcfef4b99605f872b6c3b6d05c045385cdea3d1b702906a0ed930df7bcb7deac"
+  },
+  "disc_header": {
+    "product": "T-20610G",
+    "version": "V2.002",
+    "date": "19971211"
+  },
+  "limits": [
+    "Android core version not yet matched.",
+    "BIOS and core loading established; gameplay acceptance pending."
+  ]
+}
