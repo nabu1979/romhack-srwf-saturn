@@ -2,7 +2,7 @@
 
 ## 現在地
 
-原本識別とBeetle Saturnによる通常起動・プロローグ到達を確認。開始ステートからの120frame再実行も全field・画面一致。[原版比較基準](tests/ORIGINAL_PROLOGUE.md)。早送り・戦闘スキップは未実装。
+プロローグ早送り候補を実装。Rを押している間、本文スクロールを約6倍にする。通常起動・解除・自然終了を確認。[解析](analysis/PROLOGUE.md)・[試験](tests/PROLOGUE01.md)・[生成手順](../reproduction/BUILD_F_PROLOGUE.md)。戦闘スキップは未実装。
 
 ## 最初に確認すること
 

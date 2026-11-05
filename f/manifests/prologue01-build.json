@@ -1,0 +1,32 @@
+{
+  "source_sha256": "c198a93007d46161abe769b6f579f01cae89e23737c0a2ff38ec314d43b3adf8",
+  "adapter_sha256": "fb15b532c6a284a28a4f39b59fcfcd916400ef0b4349672f89e42a686f8c62bc",
+  "output_sha256": "02f749e64f2ef8d54cbe4302055e9d1a5d9087a72a3a06aac98f2b957c92b378",
+  "output_bytes": 578512032,
+  "changed_sectors": [
+    2,
+    372,
+    378
+  ],
+  "code_address": "0x06003400",
+  "scope": "F Rev B prologue only; battle skip not implemented",
+  "full_sector_diff_verified": [
+    2,
+    372,
+    378
+  ],
+  "diagnostic_pcm_600frames": {
+    "format": "s16le stereo 44100 Hz",
+    "samples_per_channel": 442282,
+    "sha256": "6be98c622f10c2f64b6e8024332041e7688040d602af55cc6fdc3c63c229a9f4",
+    "normal_equals_fast": true,
+    "note": "same original start state; diagnostic adapter at 06003000; cold-boot adapter relocated to 06003400"
+  },
+  "cold_boot_pcm_600frames": {
+    "format": "s16le stereo 44100 Hz",
+    "samples_per_channel": 442282,
+    "sha256": "6be98c622f10c2f64b6e8024332041e7688040d602af55cc6fdc3c63c229a9f4",
+    "normal_equals_fast": true,
+    "note": "Cold-boot adapter at 06003400; normal and R-held captures equal diagnostic PCM hash"
+  }
+}

@@ -6,7 +6,7 @@ PS版とは別repoで管理し、サターン版FとF完結編はこのrepo内�
 
 ## 現在地
 
-2026-11-05：原媒体・BIOSを識別し、Beetle SaturnでFの原版プロローグへ到達。開始状態から120frameの保存・復元再実行は全state field・画面一致。[比較基準](f/tests/ORIGINAL_PROLOGUE.md)。早送り・戦闘スキップの実装と配布版はまだない。
+2026-11-05：Fのプロローグ早送り候補を実装し、通常起動・R保持での約6倍進行・解除・自然終了を確認。[試験記録](f/tests/PROLOGUE01.md)、[ビルド手順](reproduction/BUILD_F_PROLOGUE.md)。音声は原版と候補の同一区間でPCM完全一致。戦闘スキップと完結編は未実装。
 
 ユーザーの対象環境はAndroid RetroArch／Beetle Saturn。入力ボタン・早送り倍率は調査して決める。PS版のDuckStation設定やボタンをサターン版の条件にはしない。
 
