@@ -6,6 +6,8 @@ PS版とは別repoで管理し、サターン版FとF完結編はこのrepo内�
 
 ## 現在地
 
+戦闘スキップのHPバー・ダメージ・MISS表示をF／完結編に追加中。[実装・対照試験](reproduction/BUILD_BATTLE_DISPLAY.md)。診断ステートでの表示と戦闘結果一致を確認し、通常起動版への組込みを進めている。下記BATTLE_SKIP01は結果表示追加前の配布版。
+
 2026-11-05：Fのプロローグ早送りと戦闘スキップを統合し、通常起動から第1話のXスキップ・通常Aとの結果一致を確認。[統合試験版（Drive）](https://drive.google.com/drive/folders/1g0eGyTDrO2V7nQnzRvBTsyLS2udABHEe)は4分割ZIP、全part読戻し照合済み。R保持でプロローグ約6倍、戦闘確認でXを新しく押すと演出省略、Aは通常戦闘。[入力試験](f/tests/BATTLE_INPUT.md)・[生成手順](reproduction/BUILD_F_BATTLE.md)。マップ上の専用ダメージ表示、Android実機受入、特殊戦闘の網羅は残っている。
 
 完結編も戦闘スキップとプロローグ早送りを統合し、通常起動から確認。[完結編統合試験版（Drive）](https://drive.google.com/drive/folders/1-akpIeElcwYsjHwL932FNwbsLARzTNfr)。[完結編の状況](ff/README.md)を参照。

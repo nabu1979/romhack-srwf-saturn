@@ -1,0 +1,357 @@
+{
+  "scope": "Private diagnostic state injection, not cold boot or Android acceptance",
+  "builds": {
+    "f": {
+      "title": "f",
+      "experimental": true,
+      "source_sha256": "c63f312a9baec40c152ea478c593ac93ee528bedbcee053c653172973be0e58d",
+      "config_sha256": "c3aa6e8d78a21d14cb0162a4691ef18647a6e07f5819672c786b5e7ecd7d61fc",
+      "base_adapter_sha256": "98645d07aa285df77161b39444ceb3c7b31d8f8eb32ad8d6f2d243c884aad5b6",
+      "code_sha256": "a7c04f025f4f7966983e84d94f5c61ba0828e459345015a4599a73422ae81866",
+      "code_bytes": 1532,
+      "entry": 100678036,
+      "code_base": 100677632,
+      "state_base": 100679424,
+      "runtime_end": 100679680,
+      "ip_read_bytes": 8192,
+      "payload_sha256": "7d63afe3a257f3e5d632d1d3d08be68596d8e7c39bd8775af2f1414bc3c9d667"
+    },
+    "ff": {
+      "title": "ff",
+      "experimental": true,
+      "source_sha256": "c63f312a9baec40c152ea478c593ac93ee528bedbcee053c653172973be0e58d",
+      "config_sha256": "1fdd045874fb4ae711c9d7b32facbae54472ef45f9b1a8e055071ebd92e859b9",
+      "base_adapter_sha256": "127a67e09406d2db888be8c4c5a927e92e35175f0530fdf5b804e23a35011c59",
+      "code_sha256": "9987cc8ffff1666dbb2870d6654f88da02e27ed5cfb7d5ee956c3c54161355e4",
+      "code_bytes": 1532,
+      "entry": 100678036,
+      "code_base": 100677632,
+      "state_base": 100679424,
+      "runtime_end": 100679680,
+      "ip_read_bytes": 8192,
+      "payload_sha256": "1b1e800b8f3eabc71bb06e701056d98c17d8aa596e676acbedf4751be751259d"
+    }
+  },
+  "cases": {
+    "moved": {
+      "units": {
+        "equal": true,
+        "display_sha256": "f9e162a9dd366fdfc501540935a8294b958f005d18d05c78c28aac9f2264f70f",
+        "control_sha256": "f9e162a9dd366fdfc501540935a8294b958f005d18d05c78c28aac9f2264f70f",
+        "different_offsets": []
+      },
+      "pilots": {
+        "equal": true,
+        "display_sha256": "18ed2010e10280cfe1fae2cc8cbebd519438e2fdf3d3171f8a60acfe81812696",
+        "control_sha256": "18ed2010e10280cfe1fae2cc8cbebd519438e2fdf3d3171f8a60acfe81812696",
+        "different_offsets": []
+      },
+      "resources": {
+        "equal": true,
+        "display_sha256": "9aee2f35fec83bd091ed6925f1370d69ffbd86ca56d759f1e629126b7cd7764a",
+        "control_sha256": "9aee2f35fec83bd091ed6925f1370d69ffbd86ca56d759f1e629126b7cd7764a",
+        "different_offsets": []
+      },
+      "actors": {
+        "equal": true,
+        "display_sha256": "34c6641ff5f22dd04793c62746c921509d5a4e9fc37f2ad09b9b2113f2f414e2",
+        "control_sha256": "34c6641ff5f22dd04793c62746c921509d5a4e9fc37f2ad09b9b2113f2f414e2",
+        "different_offsets": []
+      },
+      "display": {
+        "phase": 0,
+        "side_count": 2,
+        "capacity_faults": 0,
+        "seen": 1,
+        "sides": [
+          [
+            6200,
+            6200,
+            1009,
+            0,
+            61
+          ],
+          [
+            1665,
+            4500,
+            1380,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "enemy": {
+      "units": {
+        "equal": true,
+        "display_sha256": "658e182e2fb0d3e582a23c26a8713b9f7c9b7774c48149ee61626920ae5514e7",
+        "control_sha256": "658e182e2fb0d3e582a23c26a8713b9f7c9b7774c48149ee61626920ae5514e7",
+        "different_offsets": []
+      },
+      "pilots": {
+        "equal": true,
+        "display_sha256": "2645b3203031c0b47fd2905ba66926f2348a8e4019c3740239c2460ef2871175",
+        "control_sha256": "2645b3203031c0b47fd2905ba66926f2348a8e4019c3740239c2460ef2871175",
+        "different_offsets": []
+      },
+      "resources": {
+        "equal": true,
+        "display_sha256": "41bf2883406eb99051bb6287bb2404d4a29939138e0bfdd31aa3fd93c55509e8",
+        "control_sha256": "41bf2883406eb99051bb6287bb2404d4a29939138e0bfdd31aa3fd93c55509e8",
+        "different_offsets": []
+      },
+      "actors": {
+        "equal": true,
+        "display_sha256": "ee939a553a72baaf6492451e9fc6ab36ceaaec79ee18ea0906bec0dd1fb26326",
+        "control_sha256": "ee939a553a72baaf6492451e9fc6ab36ceaaec79ee18ea0906bec0dd1fb26326",
+        "different_offsets": []
+      },
+      "display": {
+        "phase": 0,
+        "side_count": 2,
+        "capacity_faults": 0,
+        "seen": 1,
+        "sides": [
+          [
+            1665,
+            4500,
+            0,
+            1,
+            0
+          ],
+          [
+            6200,
+            6200,
+            1363,
+            0,
+            61
+          ]
+        ]
+      }
+    },
+    "premove": {
+      "units": {
+        "equal": true,
+        "display_sha256": "75b7f491ea10fac22fe35a428b757706bc0ad3226ae31be8154864155dd68731",
+        "control_sha256": "75b7f491ea10fac22fe35a428b757706bc0ad3226ae31be8154864155dd68731",
+        "different_offsets": []
+      },
+      "pilots": {
+        "equal": true,
+        "display_sha256": "c0601948b9db25a1419e279d10622ef62abd965ae4c2c294d48e09800196031d",
+        "control_sha256": "c0601948b9db25a1419e279d10622ef62abd965ae4c2c294d48e09800196031d",
+        "different_offsets": []
+      },
+      "resources": {
+        "equal": true,
+        "display_sha256": "980e7b74b8658be63c62b092797e02454f585ac6e0277bf6b153d83f1431712d",
+        "control_sha256": "980e7b74b8658be63c62b092797e02454f585ac6e0277bf6b153d83f1431712d",
+        "different_offsets": []
+      },
+      "actors": {
+        "equal": true,
+        "display_sha256": "d1eaa6f33b97d9e11c14db5a3bca91eca61369e16c36b94498688361348da1cf",
+        "control_sha256": "d1eaa6f33b97d9e11c14db5a3bca91eca61369e16c36b94498688361348da1cf",
+        "different_offsets": []
+      },
+      "display": {
+        "phase": 0,
+        "side_count": 2,
+        "capacity_faults": 0,
+        "seen": 1,
+        "sides": [
+          [
+            4837,
+            6200,
+            675,
+            0,
+            61
+          ],
+          [
+            1665,
+            4500,
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "defense": {
+      "units": {
+        "equal": true,
+        "display_sha256": "0628bbc327c083d2922754ea4b8604b8dc53352189e71503ab78bb1016e779b5",
+        "control_sha256": "0628bbc327c083d2922754ea4b8604b8dc53352189e71503ab78bb1016e779b5",
+        "different_offsets": []
+      },
+      "pilots": {
+        "equal": true,
+        "display_sha256": "7f5711204bec507a0b516a3844897af18d43d4dd011eaeb65dd5b20cddf35fa3",
+        "control_sha256": "7f5711204bec507a0b516a3844897af18d43d4dd011eaeb65dd5b20cddf35fa3",
+        "different_offsets": []
+      },
+      "resources": {
+        "equal": true,
+        "display_sha256": "9a67f042d69f7030b9183c242bde6af6e4147c11a3e8ce6d9026d1449f4c6293",
+        "control_sha256": "9a67f042d69f7030b9183c242bde6af6e4147c11a3e8ce6d9026d1449f4c6293",
+        "different_offsets": []
+      },
+      "actors": {
+        "equal": true,
+        "display_sha256": "ee939a553a72baaf6492451e9fc6ab36ceaaec79ee18ea0906bec0dd1fb26326",
+        "control_sha256": "ee939a553a72baaf6492451e9fc6ab36ceaaec79ee18ea0906bec0dd1fb26326",
+        "different_offsets": []
+      },
+      "display": {
+        "phase": 0,
+        "side_count": 1,
+        "capacity_faults": 0,
+        "seen": 1,
+        "sides": [
+          [
+            1665,
+            4500,
+            863,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "evade": {
+      "units": {
+        "equal": true,
+        "display_sha256": "229686d3cf3c31cfb9178849da9a96507aba3ef503846415b38156adeace2f21",
+        "control_sha256": "229686d3cf3c31cfb9178849da9a96507aba3ef503846415b38156adeace2f21",
+        "different_offsets": []
+      },
+      "pilots": {
+        "equal": true,
+        "display_sha256": "2645b3203031c0b47fd2905ba66926f2348a8e4019c3740239c2460ef2871175",
+        "control_sha256": "2645b3203031c0b47fd2905ba66926f2348a8e4019c3740239c2460ef2871175",
+        "different_offsets": []
+      },
+      "resources": {
+        "equal": true,
+        "display_sha256": "48f8f9e09d8a2908013ac5d2337b8cc695f44376293e52dd5a9ed342ac6f6e72",
+        "control_sha256": "48f8f9e09d8a2908013ac5d2337b8cc695f44376293e52dd5a9ed342ac6f6e72",
+        "different_offsets": []
+      },
+      "actors": {
+        "equal": true,
+        "display_sha256": "2e89617f412982500195c4fadbdf307424a64c35ef45ef4494b0081fd1304fe6",
+        "control_sha256": "2e89617f412982500195c4fadbdf307424a64c35ef45ef4494b0081fd1304fe6",
+        "different_offsets": []
+      },
+      "display": {
+        "phase": 0,
+        "side_count": 1,
+        "capacity_faults": 0,
+        "seen": 1,
+        "sides": [
+          [
+            1665,
+            4500,
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "kill": {
+      "units": {
+        "equal": true,
+        "display_sha256": "a3768e37326ff142af6b8d4c3129744397496f3226e652116592bffb33989eec",
+        "control_sha256": "a3768e37326ff142af6b8d4c3129744397496f3226e652116592bffb33989eec",
+        "different_offsets": []
+      },
+      "pilots": {
+        "equal": true,
+        "display_sha256": "4bf5e6ae18027e0f37072f919b4a176516e15a5f2f06d08d37bda62c00d49aa6",
+        "control_sha256": "4bf5e6ae18027e0f37072f919b4a176516e15a5f2f06d08d37bda62c00d49aa6",
+        "different_offsets": []
+      },
+      "resources": {
+        "equal": true,
+        "display_sha256": "383ce8f5d138c78716a2a00890a71c565c43535340874b5651d9fde180cbe756",
+        "control_sha256": "383ce8f5d138c78716a2a00890a71c565c43535340874b5651d9fde180cbe756",
+        "different_offsets": []
+      },
+      "actors": {
+        "equal": false,
+        "display_sha256": "0d456417f9542ff5e44d54735b5637bd9850bb783e2e3e2bd5d38a9f6aa27d6b",
+        "control_sha256": "6e05cc62a559da62b79af7fdca51fceb7cdbfa8aab2ea640e3ae081aafdee77f",
+        "different_offsets": [
+          3
+        ],
+        "note": "Only actor 0 byte 3 differs (native cursor blink bit); combat/unit/pilot/resource tables match."
+      },
+      "display": {
+        "phase": 0,
+        "side_count": 1,
+        "capacity_faults": 0,
+        "seen": 1,
+        "sides": [
+          [
+            1,
+            6200,
+            1,
+            0,
+            61
+          ]
+        ]
+      },
+      "setup": "Controlled diagnostic: set defender HP to 1 before native calculation in both variants."
+    },
+    "f_enemy": {
+      "units": {
+        "equal": true,
+        "display_sha256": "3a8966ae8d7732af22c32229a9d0899f9944809d62f9fbc6ed96732b57bfbe3c",
+        "control_sha256": "3a8966ae8d7732af22c32229a9d0899f9944809d62f9fbc6ed96732b57bfbe3c",
+        "different_offsets": []
+      },
+      "pilots": {
+        "equal": true,
+        "display_sha256": "8f142b3fc9c49922c5441a4e92a32436bd129fdb4b3488ed3b0668a03de12a48",
+        "control_sha256": "8f142b3fc9c49922c5441a4e92a32436bd129fdb4b3488ed3b0668a03de12a48",
+        "different_offsets": []
+      },
+      "resources": {
+        "equal": true,
+        "display_sha256": "9230da216af179793cd31442303892ea94954ddccfef5b793b38aee5982e024a",
+        "control_sha256": "9230da216af179793cd31442303892ea94954ddccfef5b793b38aee5982e024a",
+        "different_offsets": []
+      },
+      "actors": {
+        "equal": true,
+        "display_sha256": "9371cf6e17af4062ee6048e38095c9a05efc6409d509e6348c385ec98ba2b18b",
+        "control_sha256": "9371cf6e17af4062ee6048e38095c9a05efc6409d509e6348c385ec98ba2b18b",
+        "different_offsets": []
+      },
+      "display": {
+        "phase": 0,
+        "side_count": 2,
+        "capacity_faults": 0,
+        "seen": 1,
+        "sides": [
+          [
+            7000,
+            7000,
+            555,
+            0,
+            0
+          ],
+          [
+            2600,
+            2600,
+            1390,
+            0,
+            66
+          ]
+        ]
+      },
+      "alignment": "Overlay adds 208 frames. Rechecked display at +208 frames: VM PC 0x2022fd4c and all four tables match control."
+    }
+  }
+}

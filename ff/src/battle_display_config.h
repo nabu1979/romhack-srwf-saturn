@@ -1,0 +1,17 @@
+#define NATIVE_DRAW 0x060add74
+#define NATIVE_COMMIT 0x0606a66c
+#define VM 0x060c6d70
+#define DEPTH 0x060c6db4
+#define STACK 0x060c6d74
+#define COMMIT_PC 0x2021e470
+#define COMMIT_RETURN 0x2021e414
+#define ACTORS 0x060b855c
+#define UNITS 0x060b8568
+#define ACTOR_IDS 0x060c6b04
+#define ACTIONS 0x060c6b00
+#define RESULT0 0x060c6af8
+#define RESULT1 0x060c6cd0
+#define STATS 0x060c6ab0
+#define SUBSTITUTE 0x0605769c
+#define VERTICES 0x060c6eac
+#define ACTOR_SLOT 0x060d2396
