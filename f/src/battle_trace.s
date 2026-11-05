@@ -1,4 +1,7 @@
 /* Private-state diagnostics only: count native calculation/commit calls. */
+.ifndef TRACE_BASE
+.set TRACE_BASE, 0x06003700
+.endif
 .section .text
 .global trace_calc
 trace_calc:
@@ -23,10 +26,10 @@ copy_calc:
  rts
  nop
 .balign 4
-counters: .long 0x06003700
+counters: .long TRACE_BASE
 native_calc: .long 0x06062ec0
 result_src: .long 0x060c0600
-calc_dest: .long 0x06003740
+calc_dest: .long TRACE_BASE+0x40
 .global trace_commit
 trace_commit:
  sts.l pr,@-r15
@@ -50,7 +53,7 @@ copy_commit:
  rts
  nop
 .balign 4
-commit_counter: .long 0x06003704
+commit_counter: .long TRACE_BASE+4
 result_src2: .long 0x060c0600
-commit_dest: .long 0x060037e0
+commit_dest: .long TRACE_BASE+0xe0
 native_commit: .long 0x06064220

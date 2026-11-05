@@ -2,7 +2,7 @@
 
 ## 現在地
 
-プロローグ早送り候補を実装。Rを押している間、本文スクロールを約6倍にする。通常起動・解除・自然終了を確認。[解析](analysis/PROLOGUE.md)・[試験](tests/PROLOGUE01.md)・[生成手順](../reproduction/BUILD_F_PROLOGUE.md)。戦闘スキップは未実装。
+プロローグ早送り候補を実装。Rを押している間、本文スクロールを約6倍にする。通常起動・解除・自然終了を確認。[解析](analysis/PROLOGUE.md)・[試験](tests/PROLOGUE01.md)・[生成手順](../reproduction/BUILD_F_PROLOGUE.md)。戦闘スキップは私有ステートで反撃・移動前攻撃のX受付と通常A対照まで確認。[入力試験](tests/BATTLE_INPUT.md)。通常起動への組込みと表示は未完。
 
 ## 最初に確認すること
 

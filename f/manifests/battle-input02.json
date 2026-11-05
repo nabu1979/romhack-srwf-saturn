@@ -1,0 +1,224 @@
+{
+  "diagnostic_only": true,
+  "build02": {
+    "trace": {
+      "base": 100676864,
+      "symbols": {
+        "trace_calc": 100676864,
+        "trace_commit": 100676920
+      },
+      "bytes": 112,
+      "sha256": "1ebf6de52078c66c21a3021114534b60e21e78bda72075b5b07296f96fe998ac",
+      "source_sha256": "68e7d22e29f3cd5a82306669151acc0bc1dbc2b9c20d48439787e335c1d36920"
+    },
+    "input": {
+      "base": 100677120,
+      "symbols": {
+        "battle_condition": 100677348,
+        "enemy_input": 100677120,
+        "player_input": 100677472
+      },
+      "bytes": 536,
+      "sha256": "9de1f09cdf8206d9382d6fa9dabcaa3b8c556dabb38ff1002178f5f4ae3f14e2",
+      "source_sha256": "5743fcd0ca3f18cad06f4336398e09e553d36f5a8c2e90f89dcd85b227204bf6"
+    }
+  },
+  "cases": [
+    {
+      "case": "input-start",
+      "sha256": "eabda7c50dd8b551e187d61ac371f7eef37ad7d004a14abe1fd2646e06eee856",
+      "pending_armed_accepted_skipped_depth": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "calculation_commit": [
+        0,
+        0
+      ]
+    },
+    {
+      "case": "input-armed",
+      "sha256": "6b20ef4998677084fc8fb9657450951b01542272c77259ba77866f88956f7307",
+      "pending_armed_accepted_skipped_depth": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "calculation_commit": [
+        0,
+        0
+      ]
+    },
+    {
+      "case": "input-x-after",
+      "sha256": "793c6b627a0e45d647bebdfa19398d3f2f5ab7498b358dcad8a17fdb9e432870",
+      "pending_armed_accepted_skipped_depth": [
+        0,
+        0,
+        1,
+        1,
+        6
+      ],
+      "calculation_commit": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": "input-a-after",
+      "sha256": "f0c372189df98b6d2f0dec080d160eafce91900ef7a38e7d3018be6551f2cee8",
+      "pending_armed_accepted_skipped_depth": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "calculation_commit": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": "held-entry",
+      "sha256": "fa2060bead74321c6cf7b4022162d2905d855d1d5f441dd3a51625ac5ee38066",
+      "pending_armed_accepted_skipped_depth": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "calculation_commit": [
+        0,
+        0
+      ]
+    },
+    {
+      "case": "held-rejected",
+      "sha256": "4b0240bf5bca7251fcb923fd4629f3c024957c938e293ff8876aff1dade086f8",
+      "pending_armed_accepted_skipped_depth": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "calculation_commit": [
+        0,
+        0
+      ]
+    },
+    {
+      "case": "selection-rejected",
+      "sha256": "70dbf19c25ee75226431ce4e10bd7694a0c5ed1b4a9a8efa73cf42f711559607",
+      "pending_armed_accepted_skipped_depth": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "calculation_commit": [
+        0,
+        0
+      ]
+    },
+    {
+      "case": "simultaneous-normal",
+      "sha256": "64fe2d042ccc759d6bc6d0ee4e9d139156ceeee6f7fdfe8be2e2eafc6f55d296",
+      "pending_armed_accepted_skipped_depth": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "calculation_commit": [
+        1,
+        0
+      ]
+    },
+    {
+      "case": "player-input02",
+      "sha256": "597dfd8e65972959c3e927392c48c1c001f5d3786a42f256ce1bf76fd7955410",
+      "pending_armed_accepted_skipped_depth": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "calculation_commit": [
+        0,
+        0
+      ]
+    },
+    {
+      "case": "player-armed02",
+      "sha256": "5d11922eef1e1286a099c0b8479d1de4aca89cf643a639d048e850c82988847f",
+      "pending_armed_accepted_skipped_depth": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "calculation_commit": [
+        0,
+        0
+      ]
+    },
+    {
+      "case": "player-x02",
+      "sha256": "ea58b53d2d1881e9ffe224cd6ceeca0ab0a272edb91d81c9d1ce3a999ec5e9b5",
+      "pending_armed_accepted_skipped_depth": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "calculation_commit": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": "player-a02",
+      "sha256": "a03a51410fe205732294c83f3d9bd435e8a3d4dd2c9eaed4d97a6ff61e5356a3",
+      "pending_armed_accepted_skipped_depth": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "calculation_commit": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": "idle-phase4",
+      "sha256": "51982e55f35f0a696ba3e0945cfe2d67d37f1f3d6a48fc9f7c718010c8564cd7",
+      "pending_armed_accepted_skipped_depth": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "calculation_commit": [
+        1,
+        1
+      ]
+    }
+  ],
+  "input01_code_sha256": "f08f1ca96357adc407311ec2afe6d661a077e29219cceeeaa4627f915898c53a"
+}
