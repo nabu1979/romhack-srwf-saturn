@@ -1,0 +1,15 @@
+{
+  "title": "f",
+  "platform": "Sega Saturn",
+  "inputs": {
+    "chd": {
+      "bytes": 363841443,
+      "sha256": "221f113e260f0ef443184461d2b6f65255dd92f88c809af55ce3423b71f25e6b"
+    },
+    "executable_0": {
+      "bytes": 731504,
+      "sha256": "a7e9a648641d728dcf6f60a778d6a1e5ccfebc77c92a0d3fd64cbcd5f19db409"
+    }
+  },
+  "status": "Input hashes only; revision and runtime behavior require separate verification."
+}
