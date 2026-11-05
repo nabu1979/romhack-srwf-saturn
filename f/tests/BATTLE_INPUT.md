@@ -33,3 +33,15 @@ python tools/inspect_battle_trace.py PRIVATE/after.state --trace-base 0x06003c00
 元のPROLOGUE01から到達したステートを使用。既知のinput01診断が入った私有コピーのみ `--replace-input01` で既知imageと表を照合して置換できる。これは元媒体や原本セーブの改変ではない。旧probeがあれば無条件で消してよいという仕組みにはしない。
 
 移動後攻撃、MISS・防御・特殊戦闘、表示部品、通常起動への組込み・Android受入は残る。
+
+## input03 の追加確認
+
+移動後攻撃の同じoperand・深さ1でreturn2022b7a1を実際に採取し、許可callerへ追加した。X/A双方で計算・確定各1、計算直後160byte・全unit table・pilot block・低RAM先頭1440byteが一致。120mm機関砲の弾数は2020002aで20→19、双方一致。
+
+防御は双方HP7000→6723。回避を選んだ別の対照は原計算でMISSになり、双方HP7000を保持。人工的な結果の書換えはしていない。これらも同じ資源・pilot blockが一致。[input03識別](../manifests/battle-input03.json)。
+
+input03の通常起動候補はIPの未使用領域内にprologue124byteとbattle544byte、状態用領域を配置する。領域末尾06003800、元IPロード長1800のまま。メディア変更は4セクタ、通常の計算・確定関数を置換しない。追加RAMやCPU速度変更は不要。通常起動の通し確認と配布前の照合を進める。
+
+## 統合試験版の配布
+
+SRWF_SATURN_BATTLE_SKIP01_TRIAL01 をDriveへ配布。ZIP CRC・内包CHD SHA-256・アップロード後4partの全バイト読戻しを照合した。既定のData only設定では通常起動、プロローグ、スーパー系第1話のマジンガー動画終了からマップ復帰まで確認。Android実機と全ステージは未検証。

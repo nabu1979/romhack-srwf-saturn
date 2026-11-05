@@ -16,17 +16,18 @@ def sha(p):
         return hashlib.file_digest(f, 'sha256').hexdigest()
 
 
-def build(src, code_path, out):
+def build(src, code_path, out, *, code_sha=CODE_SHA, input_address=0x06003444, extra_edits=()):
     if 'private' not in out.resolve().parts:
         raise ValueError('output must be private')
     if out.exists():
         raise ValueError('output exists')
-    if sha(src) != RAW_SHA or sha(code_path) != CODE_SHA:
+    if sha(src) != RAW_SHA or sha(code_path) != code_sha:
         raise ValueError('unsupported input or adapter build')
     code = code_path.read_bytes()
     edits = [(0x1400, bytes(len(code)), code),
              (24*2048+0xb5490-0x4000, struct.pack('>I',0x06073c14),struct.pack('>I',0x06003400)),
-             (24*2048+0xb27ac-0x4000, struct.pack('>I',0x0601b514),struct.pack('>I',0x06003444))]
+             (24*2048+0xb27ac-0x4000, struct.pack('>I',0x0601b514),struct.pack('>I',input_address))]
+    edits.extend(extra_edits)
     changed = {}
     with src.open('rb') as f:
         for offset, before, after in edits:
@@ -49,10 +50,10 @@ def build(src, code_path, out):
                 start = (sector-lba)*2352
                 if 0 <= start < len(b): b[start:start+2352] = patched
             g.write(b); h.update(b); lba += len(b)//2352
-    receipt = {'source_sha256':RAW_SHA,'adapter_sha256':CODE_SHA,
+    receipt = {'source_sha256':RAW_SHA,'adapter_sha256':code_sha,
                'output_sha256':h.hexdigest(),'output_bytes':out.stat().st_size,
                'changed_sectors':sorted(changed),'code_address':'0x06003400',
-               'scope':'F Rev B prologue only; battle skip not implemented'}
+               'scope':'F Rev B prologue only' if not extra_edits else 'F Rev B prologue and battle input candidate'}
     out.with_suffix('.json').write_text(json.dumps(receipt,indent=2)+'\n')
     print(json.dumps(receipt,indent=2))
 

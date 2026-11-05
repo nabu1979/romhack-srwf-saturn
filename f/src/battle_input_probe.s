@@ -1,4 +1,7 @@
 /* Confirmation diagnostics only. No map display or boot integration yet. */
+.ifndef SKIP_STATE
+.set SKIP_STATE, 0x06003e00
+.endif
 .section .text
 .global enemy_input
  enemy_input:
@@ -101,7 +104,7 @@ input_done:
 confirm: .word 0x0400
 accepted_return: .word 0x5001
 .balign 4
-data_base: .long 0x06003e00
+data_base: .long SKIP_STATE
 vm: .long 0x060c0900
 prompt: .long 0x2022c16a
 held: .long 0x060c06d2
@@ -167,7 +170,7 @@ gate_done:
 native_condition: .long 0x0601faa8
 gate_vm: .long 0x060c0900
 gate_pc: .long 0x2022c257
-gate_data: .long 0x06003e00
+gate_data: .long SKIP_STATE
 gate_depth: .long 0x060c0944
 gate_stack: .long 0x060c0904
 condition_flag: .long 0x060c0715
@@ -218,7 +221,11 @@ p_pressed:
  mov.l @r1,r2
  mov.l p_return,r3
  cmp/eq r3,r2
+ bt p_owner_ok
+ mov.l p_moved_return,r3
+ cmp/eq r3,r2
  bf p_native
+p_owner_ok:
  mov.l r2,@(24,r8)
  mov #1,r1
  mov.l r1,@(20,r8)
@@ -253,7 +260,7 @@ p_done:
 p_confirm: .word 0x0400
 p_accepted: .word 0x5002
 .balign 4
-p_data: .long 0x06003e00
+p_data: .long SKIP_STATE
 p_vm: .long 0x060c0900
 p_pc: .long 0x2022c1c9
 p_held: .long 0x060c06d2
@@ -261,4 +268,5 @@ p_new: .long 0x060c06d4
 p_depth: .long 0x060c0944
 p_stack: .long 0x060c0904
 p_return: .long 0x2022b881
+p_moved_return: .long 0x2022b7a1
 p_original: .long 0x06003444

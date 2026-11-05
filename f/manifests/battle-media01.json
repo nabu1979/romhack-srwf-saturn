@@ -1,0 +1,34 @@
+{
+  "scope": "Prologue and guarded battle input; no map damage display yet",
+  "payload_sha256": "98645d07aa285df77161b39444ceb3c7b31d8f8eb32ad8d6f2d243c884aad5b6",
+  "input": {
+    "state_base": 100677376,
+    "base": 100676736,
+    "symbols": {
+      "battle_condition": 100676964,
+      "enemy_input": 100676736,
+      "player_input": 100677088
+    },
+    "bytes": 544,
+    "sha256": "3cb219a072a083db54eb3756a563cd0b083e92ec631873b19165d23f49e12566",
+    "source_sha256": "b02c5ac9a8e41330bebbffd912098b4db05808466fddeb2ebbfcd06138c9f297"
+  },
+  "runtime_state_address": "0x06003700",
+  "runtime_end": "0x06003800",
+  "extra_ram": false,
+  "media_written": true,
+  "media": {
+    "source_sha256": "c198a93007d46161abe769b6f579f01cae89e23737c0a2ff38ec314d43b3adf8",
+    "adapter_sha256": "98645d07aa285df77161b39444ceb3c7b31d8f8eb32ad8d6f2d243c884aad5b6",
+    "output_sha256": "386f9968183a250beb18f3bdb217cd7f0ebdb9c155e9f702d61cbd4c22520655",
+    "output_bytes": 578512032,
+    "changed_sectors": [
+      2,
+      372,
+      373,
+      378
+    ],
+    "code_address": "0x06003400",
+    "scope": "F Rev B prologue and battle input candidate"
+  }
+}

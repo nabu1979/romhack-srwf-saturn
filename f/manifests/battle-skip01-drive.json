@@ -1,0 +1,63 @@
+{
+  "chd_sha256": "0427e0e57076e5b95a2bb3025a01160f4a85a7452cb410e876291127a7c7e952",
+  "chd_bytes": 364631601,
+  "zip_sha256": "35d3c8d152a7396e80b25cc7a5ce51e40fc8429a06ed5122526a1e41bd55bb56",
+  "zip_bytes": 364633318,
+  "zip_crc_verified": true,
+  "zip_chd_sha256_verified": true,
+  "parts": [
+    {
+      "name": "SRWF_SATURN_BATTLE_SKIP01_TRIAL01.zip.001",
+      "size": 94371840,
+      "sha256": "6ed1c206b3c8a0f40c084d2d43a7a90fc0527c243a60c150f965b57ec901c7a2"
+    },
+    {
+      "name": "SRWF_SATURN_BATTLE_SKIP01_TRIAL01.zip.002",
+      "size": 94371840,
+      "sha256": "df1efb0be066c8f6ca909aa5921a17265d572dee81b8b09c494356973596e90a"
+    },
+    {
+      "name": "SRWF_SATURN_BATTLE_SKIP01_TRIAL01.zip.003",
+      "size": 94371840,
+      "sha256": "ef73295b8cb4908b9f77b05876e94872a7279b1d9801a3c909df1ce7fb42f79c"
+    },
+    {
+      "name": "SRWF_SATURN_BATTLE_SKIP01_TRIAL01.zip.004",
+      "size": 81517798,
+      "sha256": "3a89ea83ed772782d99a5a6bbd6287bea7fd60a76f76e937b79751a43b1d62e9"
+    }
+  ],
+  "readback": [
+    {
+      "name": "SRWF_SATURN_BATTLE_SKIP01_TRIAL01.zip.001",
+      "drive_id": "1hbkP-ZTHlr0FuvsaFFPQxs8z0zeniq-h",
+      "bytes": 94371840,
+      "sha256": "6ed1c206b3c8a0f40c084d2d43a7a90fc0527c243a60c150f965b57ec901c7a2",
+      "verified": true
+    },
+    {
+      "name": "SRWF_SATURN_BATTLE_SKIP01_TRIAL01.zip.002",
+      "drive_id": "1nhj8lne9rXnMHBjWjHwKcoEv_c5kQ3mB",
+      "bytes": 94371840,
+      "sha256": "df1efb0be066c8f6ca909aa5921a17265d572dee81b8b09c494356973596e90a",
+      "verified": true
+    },
+    {
+      "name": "SRWF_SATURN_BATTLE_SKIP01_TRIAL01.zip.003",
+      "drive_id": "1PVRnXyAhUvCZ0lP3D69suqPLlCV6-gJP",
+      "bytes": 94371840,
+      "sha256": "ef73295b8cb4908b9f77b05876e94872a7279b1d9801a3c909df1ce7fb42f79c",
+      "verified": true
+    },
+    {
+      "name": "SRWF_SATURN_BATTLE_SKIP01_TRIAL01.zip.004",
+      "drive_id": "1Si8s7Kt2qo0_-UDlccIGkIQeO13w-Uyd",
+      "bytes": 81517798,
+      "sha256": "3a89ea83ed772782d99a5a6bbd6287bea7fd60a76f76e937b79751a43b1d62e9",
+      "verified": true
+    }
+  ],
+  "folder": "https://drive.google.com/drive/folders/1g0eGyTDrO2V7nQnzRvBTsyLS2udABHEe",
+  "scope": "F Rev B: R prologue, X battle confirmation. No new map damage display. Final not included.",
+  "build_manifest": "battle-media01.json"
+}

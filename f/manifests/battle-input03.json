@@ -1,0 +1,171 @@
+{
+  "build": {
+    "trace": {
+      "base": 100676864,
+      "symbols": {
+        "trace_calc": 100676864,
+        "trace_commit": 100676920
+      },
+      "bytes": 112,
+      "sha256": "1ebf6de52078c66c21a3021114534b60e21e78bda72075b5b07296f96fe998ac",
+      "source_sha256": "68e7d22e29f3cd5a82306669151acc0bc1dbc2b9c20d48439787e335c1d36920"
+    },
+    "input": {
+      "base": 100677120,
+      "symbols": {
+        "battle_condition": 100677348,
+        "enemy_input": 100677120,
+        "player_input": 100677472
+      },
+      "bytes": 544,
+      "sha256": "0a491482b61adc06125594bd5c91e2bd3b20889d1d183a5d8c10c9249d9e5458",
+      "source_sha256": "ee4737623463d6b8d0ffd55bc9c31e8565d75f4e2ec58653f2f0c817eca39c0d"
+    }
+  },
+  "cases": {
+    "moved-x03": {
+      "state_sha256": "262b7a3f2780ea0c7baf72705d6cb95ba02c41f0fe3dd7b2658f82d5ab11a920",
+      "calls": [
+        1,
+        1
+      ],
+      "input_counters": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "unit_table_sha256": "b659a4c88272dc36899ae80d280163ba6fd8339ae81e1178584dd7af20d64156",
+      "pilot_sha256": "ce64d7e9a9f8731cb37bab5fd1a32fceb1eda66e94481d1251ae1742f96b7ab7",
+      "resource_prefix_sha256": "fc1919179c25060ca5b8e41f5a71a08657e4f3ef3d2db499fa064762ef99ccbb",
+      "ship_hp": 6208,
+      "ship_en": 247,
+      "ammunition_at_2020002a": 19
+    },
+    "moved-a03": {
+      "state_sha256": "4a2bda7771265f4e6d25a03ca09ae7b996103d11de8ceae90f1606f99aa6f51b",
+      "calls": [
+        1,
+        1
+      ],
+      "input_counters": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unit_table_sha256": "b659a4c88272dc36899ae80d280163ba6fd8339ae81e1178584dd7af20d64156",
+      "pilot_sha256": "ce64d7e9a9f8731cb37bab5fd1a32fceb1eda66e94481d1251ae1742f96b7ab7",
+      "resource_prefix_sha256": "fc1919179c25060ca5b8e41f5a71a08657e4f3ef3d2db499fa064762ef99ccbb",
+      "ship_hp": 6208,
+      "ship_en": 247,
+      "ammunition_at_2020002a": 19
+    },
+    "moved_comparison": {
+      "calculated_results_equal": true,
+      "unit_table_equal": true,
+      "pilot_block_equal": true,
+      "resource_prefix_equal": true
+    },
+    "defense-x03": {
+      "state_sha256": "2e7ea143d8497819f63770b7028b4ca38ee7d523acf0d35404e0dd868514e708",
+      "calls": [
+        1,
+        1
+      ],
+      "input_counters": [
+        0,
+        0,
+        1,
+        1,
+        6,
+        6
+      ],
+      "unit_table_sha256": "708d5c191639aeb0ee8a2d6beb7812db99d09002242acd14daae1758cbbdaf04",
+      "pilot_sha256": "7198dbbb84d3dcd8d71d757cebfe1716f161c9db969b77c7fd4756a49b07f1d4",
+      "resource_prefix_sha256": "34f73ef8c4ab074411ab3a63bad5ec6b9a9a0c7f7ab806528f8cff19533184b2",
+      "ship_hp": 6723,
+      "ship_en": 250,
+      "ammunition_at_2020002a": 20
+    },
+    "defense-a03": {
+      "state_sha256": "2207c993431336b20ca59b0f991932ce6d8a67d62c90868edf3dbeb536d6e999",
+      "calls": [
+        1,
+        1
+      ],
+      "input_counters": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unit_table_sha256": "708d5c191639aeb0ee8a2d6beb7812db99d09002242acd14daae1758cbbdaf04",
+      "pilot_sha256": "7198dbbb84d3dcd8d71d757cebfe1716f161c9db969b77c7fd4756a49b07f1d4",
+      "resource_prefix_sha256": "34f73ef8c4ab074411ab3a63bad5ec6b9a9a0c7f7ab806528f8cff19533184b2",
+      "ship_hp": 6723,
+      "ship_en": 250,
+      "ammunition_at_2020002a": 20
+    },
+    "defense_comparison": {
+      "calculated_results_equal": true,
+      "unit_table_equal": true,
+      "pilot_block_equal": true,
+      "resource_prefix_equal": true
+    },
+    "evade-x03": {
+      "state_sha256": "dd47063f18c4ac93921fd2708c7a02bccbd7d4a65870b026c44d80559879df71",
+      "calls": [
+        1,
+        1
+      ],
+      "input_counters": [
+        0,
+        0,
+        1,
+        1,
+        6,
+        6
+      ],
+      "unit_table_sha256": "db427567e6e0ed7a033582b04410176e3222dfa90ab9dba42255e0392d3c3f6f",
+      "pilot_sha256": "ffd75cfcdbea0b45bf077c04907c08fa94bb569536588e55e3d36d8dc76f7058",
+      "resource_prefix_sha256": "34f73ef8c4ab074411ab3a63bad5ec6b9a9a0c7f7ab806528f8cff19533184b2",
+      "ship_hp": 7000,
+      "ship_en": 250,
+      "ammunition_at_2020002a": 20
+    },
+    "evade-a03": {
+      "state_sha256": "2dc1884a7e4ca21330382d34d8e55be72f41a9dfd4fa7f0c723273b178b8c8ed",
+      "calls": [
+        1,
+        1
+      ],
+      "input_counters": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unit_table_sha256": "db427567e6e0ed7a033582b04410176e3222dfa90ab9dba42255e0392d3c3f6f",
+      "pilot_sha256": "ffd75cfcdbea0b45bf077c04907c08fa94bb569536588e55e3d36d8dc76f7058",
+      "resource_prefix_sha256": "34f73ef8c4ab074411ab3a63bad5ec6b9a9a0c7f7ab806528f8cff19533184b2",
+      "ship_hp": 7000,
+      "ship_en": 250,
+      "ammunition_at_2020002a": 20
+    },
+    "evade_comparison": {
+      "calculated_results_equal": true,
+      "unit_table_equal": true,
+      "pilot_block_equal": true,
+      "resource_prefix_equal": true
+    }
+  }
+}

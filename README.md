@@ -6,9 +6,9 @@ PS版とは別repoで管理し、サターン版FとF完結編はこのrepo内�
 
 ## 現在地
 
-2026-11-05：Fのプロローグ早送り候補を実装し、通常起動・R保持での約6倍進行・解除・自然終了を確認。[試験記録](f/tests/PROLOGUE01.md)、[ビルド手順](reproduction/BUILD_F_PROLOGUE.md)。音声は原版と候補の同一区間でPCM完全一致。[Drive試験版](https://drive.google.com/drive/folders/1q8hSJaA9G0lm839igq2sKUgMqrqnL0Ct)は4分割ZIP・全part読戻し照合済み。戦闘スキップと完結編は未実装。
+2026-11-05：Fのプロローグ早送りと戦闘スキップを統合し、通常起動から第1話のXスキップ・通常Aとの結果一致を確認。[統合試験版（Drive）](https://drive.google.com/drive/folders/1g0eGyTDrO2V7nQnzRvBTsyLS2udABHEe)は4分割ZIP、全part読戻し照合済み。R保持でプロローグ約6倍、戦闘確認でXを新しく押すと演出省略、Aは通常戦闘。[入力試験](f/tests/BATTLE_INPUT.md)・[生成手順](reproduction/BUILD_F_BATTLE.md)。マップ上の専用ダメージ表示、Android実機受入、特殊戦闘の網羅、完結編実装は残っている。
 
-ユーザーの対象環境はAndroid RetroArch／Beetle Saturn。入力ボタン・早送り倍率は調査して決める。PS版のDuckStation設定やボタンをサターン版の条件にはしない。
+ユーザーの対象環境はAndroid RetroArch／Beetle Saturn。現在の操作はサターンのR・X・A。PS版のDuckStation設定やボタンをサターン版の条件にはしない。
 
 ## 入口
 

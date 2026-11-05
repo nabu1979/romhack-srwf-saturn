@@ -1,0 +1,82 @@
+{
+  "core": "Beetle Saturn v1.32.1 Linux",
+  "cache": "full",
+  "media_raw_sha256": "386f9968183a250beb18f3bdb217cd7f0ebdb9c155e9f702d61cbd4c22520655",
+  "cold_boot": true,
+  "cases": {
+    "natural": {
+      "sha256": "573772dc71ccdc2585480264fa738b102ed6777827804de2048901e284e928dd",
+      "admission": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_calculation_commit": "06062ec006064220",
+      "adapter_matches": true
+    },
+    "map-menu": {
+      "sha256": "4b529b1a82e17343cc1d0d3b171aa962e520c53c6fad6946dcc813b5713aeb4d",
+      "admission": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_calculation_commit": "06062ec006064220",
+      "adapter_matches": true
+    },
+    "enemy-prompt": {
+      "sha256": "3551ac8b171207f44688f1734ef283ceecd54afde3b9232fe658c16636c81409",
+      "admission": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_calculation_commit": "06062ec006064220",
+      "adapter_matches": true
+    },
+    "x-after": {
+      "sha256": "159a40fd988cf4722e41f206e42f2fe75a75ca29adb098649f0606ae89ebefcc",
+      "admission": [
+        0,
+        0,
+        1,
+        1,
+        6,
+        6
+      ],
+      "native_calculation_commit": "06062ec006064220",
+      "adapter_matches": true,
+      "unit_table_sha256": "3a8966ae8d7732af22c32229a9d0899f9944809d62f9fbc6ed96732b57bfbe3c",
+      "ship_hp": 6445
+    },
+    "a-after": {
+      "sha256": "88e3b0f91d09788b730f8a861d7dee20a9d91f072779e16f39810c0be33d414c",
+      "admission": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_calculation_commit": "06062ec006064220",
+      "adapter_matches": true,
+      "unit_table_sha256": "3a8966ae8d7732af22c32229a9d0899f9944809d62f9fbc6ed96732b57bfbe3c",
+      "ship_hp": 6445
+    }
+  },
+  "limits": [
+    "Real route first map only",
+    "No Android acceptance yet",
+    "Map damage display not added"
+  ]
+}

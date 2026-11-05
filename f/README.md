@@ -2,7 +2,9 @@
 
 ## 現在地
 
-プロローグ早送り候補を実装。Rを押している間、本文スクロールを約6倍にする。通常起動・解除・自然終了を確認。[解析](analysis/PROLOGUE.md)・[試験](tests/PROLOGUE01.md)・[生成手順](../reproduction/BUILD_F_PROLOGUE.md)。戦闘スキップは私有ステートで反撃・移動前攻撃のX受付と通常A対照まで確認。[入力試験](tests/BATTLE_INPUT.md)。通常起動への組込みと表示は未完。
+プロローグ早送り候補を実装。Rを押している間、本文スクロールを約6倍にする。通常起動・解除・自然終了を確認。[解析](analysis/PROLOGUE.md)・[試験](tests/PROLOGUE01.md)・[生成手順](../reproduction/BUILD_F_PROLOGUE.md)。戦闘スキップは私有ステートで反撃・移動前攻撃のX受付と通常A対照まで確認。[入力試験](tests/BATTLE_INPUT.md)。移動後攻撃・防御・回避も通常Aと比較し、通常起動する媒体への組込みまで完了。専用のマップ上ダメージ表示は未実装。
+
+[統合試験版](https://drive.google.com/drive/folders/1g0eGyTDrO2V7nQnzRvBTsyLS2udABHEe)・[配布識別情報](manifests/battle-skip01-drive.json)・[通常起動試験](manifests/battle-cold01.json)。既定のData only設定でもスーパー系第1話の動画終了・マップ復帰を確認。Androidでの受入は未確認。
 
 ## 最初に確認すること
 
@@ -13,7 +15,7 @@
 
 ## この配下で管理するもの
 
-調査が進んだ時点で、ソースは `src/`、アドレスと呼出経路は `analysis/`、媒体・ビルド・配布版の識別情報は `manifests/`、比較結果は `tests/` に置く。これらは予定先で、現時点では未作成。
+調査が進んだ時点で、ソースは `src/`、アドレスと呼出経路は `analysis/`、媒体・ビルド・配布版の識別情報は `manifests/`、比較結果は `tests/` に置く。
 
 F完結編の固定アドレスや検証結果とは区別する。
 
