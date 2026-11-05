@@ -1,0 +1,63 @@
+{
+  "chd_sha256": "3301a2ec566355cb44b6f4aa752c0745c3edb5ceb661ecd641a08c2ee06792d4",
+  "chd_bytes": 322811086,
+  "zip_sha256": "91c973e8ad6ff8ca928664995018a07674b82bd3ca25549341fb459fd92e19bd",
+  "zip_bytes": 322812613,
+  "zip_crc_verified": true,
+  "zip_chd_sha256_verified": true,
+  "parts": [
+    {
+      "name": "SRWFF_SATURN_PROLOGUE01_TRIAL01.zip.001",
+      "size": 94371840,
+      "sha256": "dd2343b78ef573cd96c7401998bbefbcefc9c009ff9ace636692f1b13f88bf52"
+    },
+    {
+      "name": "SRWFF_SATURN_PROLOGUE01_TRIAL01.zip.002",
+      "size": 94371840,
+      "sha256": "7b6371d8349e9b0c31f5018fd668f51e53b8f230f93fde553b9f354156fc22ab"
+    },
+    {
+      "name": "SRWFF_SATURN_PROLOGUE01_TRIAL01.zip.003",
+      "size": 94371840,
+      "sha256": "fcb52435d765b4899e0fdc00413ff5d41a395621e1366c15b1427814434a1e2e"
+    },
+    {
+      "name": "SRWFF_SATURN_PROLOGUE01_TRIAL01.zip.004",
+      "size": 39697093,
+      "sha256": "6c31a5943fb9271b933b689001b83ca78a4cc77c4ed6019e18923efaf96f0904"
+    }
+  ],
+  "readback": [
+    {
+      "name": "SRWFF_SATURN_PROLOGUE01_TRIAL01.zip.001",
+      "drive_id": "1UTKdgO2n7lMwyL8b1I_2FhmjcU4H8r87",
+      "bytes": 94371840,
+      "sha256": "dd2343b78ef573cd96c7401998bbefbcefc9c009ff9ace636692f1b13f88bf52",
+      "verified": true
+    },
+    {
+      "name": "SRWFF_SATURN_PROLOGUE01_TRIAL01.zip.002",
+      "drive_id": "1orZK22YUeb-qPC-32niE_H0Ziw2MzxBh",
+      "bytes": 94371840,
+      "sha256": "7b6371d8349e9b0c31f5018fd668f51e53b8f230f93fde553b9f354156fc22ab",
+      "verified": true
+    },
+    {
+      "name": "SRWFF_SATURN_PROLOGUE01_TRIAL01.zip.003",
+      "drive_id": "1EExGtM4EXTDXYlFaZOnkamoTLlNYQlFM",
+      "bytes": 94371840,
+      "sha256": "fcb52435d765b4899e0fdc00413ff5d41a395621e1366c15b1427814434a1e2e",
+      "verified": true
+    },
+    {
+      "name": "SRWFF_SATURN_PROLOGUE01_TRIAL01.zip.004",
+      "drive_id": "1EtrldVGFh7mxRlEq7xCbz89GdHPbF8TA",
+      "bytes": 39697093,
+      "sha256": "6c31a5943fb9271b933b689001b83ca78a4cc77c4ed6019e18923efaf96f0904",
+      "verified": true
+    }
+  ],
+  "folder": "https://drive.google.com/drive/folders/1wjSZ-Y45O5hIZuGp6vhTFwMcDPGfkbXU",
+  "build_commit": "9749f13528356128d336e67d9ec23aaceb2ec5f6",
+  "scope": "Final V2.000 prologue only; battle skip not included"
+}

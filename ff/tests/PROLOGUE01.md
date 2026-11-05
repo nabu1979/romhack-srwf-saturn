@@ -13,3 +13,5 @@
 ## 通常起動用媒体
 
 3セクタを変更した媒体からData only設定で新規起動し、同じ操作列で早送り・解除・自然終了を確認。原版ステートの注入は行っていない。RAM内124byteコードの一致も照合。Aを5frames入力した後600framesで主人公確認へ移ることも確認した。[通常起動の識別情報](../manifests/prologue-cold01.json)。生成CHDのverifyと再展開raw SHA-256一致も確認。Androidでの受入は未確認。
+
+配布ZIPはCRCと内包CHD SHA-256を照合し、Driveアップロード後の4part全バイト読戻しも一致した。配布名はSRWFF_SATURN_PROLOGUE01_TRIAL01。

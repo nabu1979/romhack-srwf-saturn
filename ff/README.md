@@ -4,7 +4,7 @@
 
 原版の通常起動とプロローグをBeetle Saturn 1.32.1 / Data onlyで確認。Fとの対応箇所を解析し、プロローグ早送りを媒体へ組み込み、通常起動・R保持・解除・自然終了・A終了を確認。[初期対応表](analysis/INITIAL_MAPPING.md)・[診断手順](tests/PROLOGUE01.md)。戦闘スキップは未実装。
 
-[プロローグ試験版のDriveフォルダ](https://drive.google.com/drive/folders/1wjSZ-Y45O5hIZuGp6vhTFwMcDPGfkbXU)・[ビルド手順](../reproduction/BUILD_FINAL_PROLOGUE.md)。診断対照600framesのPCMは原版と完全一致。Android実機は未確認。
+[プロローグ試験版のDriveフォルダ](https://drive.google.com/drive/folders/1wjSZ-Y45O5hIZuGp6vhTFwMcDPGfkbXU)・[配布識別情報](manifests/prologue01-drive.json)・[ビルド手順](../reproduction/BUILD_FINAL_PROLOGUE.md)。診断対照600framesのPCMは原版と完全一致。Android実機は未確認。
 
 ## 最初に確認すること
 
