@@ -1,0 +1,63 @@
+{
+  "zip_sha256": "bca695dc0f8c79279255a3fac8d5a12f6c55d6543d53bfc60ce5f7c6af367cf8",
+  "zip_bytes": 364632615,
+  "parts": [
+    {
+      "name": "SRWF_SATURN_PROLOGUE01_TRIAL01.zip.001",
+      "size": 94371840,
+      "sha256": "15b6974d563fccee647188b7f9cf569186413309258654f7d7ca4b0ebe9bfe72"
+    },
+    {
+      "name": "SRWF_SATURN_PROLOGUE01_TRIAL01.zip.002",
+      "size": 94371840,
+      "sha256": "047082720d598e78973f3ee94834f96d0bf3ad4c88ed0aea0f22eafb43758478"
+    },
+    {
+      "name": "SRWF_SATURN_PROLOGUE01_TRIAL01.zip.003",
+      "size": 94371840,
+      "sha256": "fb84d9e832411f76d15fb76808c269ece0abc342b78914c6d5919fc4c0243af1"
+    },
+    {
+      "name": "SRWF_SATURN_PROLOGUE01_TRIAL01.zip.004",
+      "size": 81517095,
+      "sha256": "21e54970c71680981f69aceb6e514041cfe340589d34fd279bc72c95366a7dad"
+    }
+  ],
+  "chd_sha256": "25014a589b8201a8c0b6c419e0dc762f1387b26115b322443549be9fe2a5974c",
+  "chd_bytes": 364631269,
+  "roundtrip_raw_sha256": "02f749e64f2ef8d54cbe4302055e9d1a5d9087a72a3a06aac98f2b957c92b378",
+  "chd_verify": true,
+  "readback": [
+    {
+      "name": "SRWF_SATURN_PROLOGUE01_TRIAL01.zip.001",
+      "drive_id": "1_npaTTI701KHbsUMJZxn7Z3CJ4S7B194",
+      "bytes": 94371840,
+      "sha256": "15b6974d563fccee647188b7f9cf569186413309258654f7d7ca4b0ebe9bfe72",
+      "verified": true
+    },
+    {
+      "name": "SRWF_SATURN_PROLOGUE01_TRIAL01.zip.002",
+      "drive_id": "1R9hfxF2JATiJknyXqivG7MTJsHtASuW9",
+      "bytes": 94371840,
+      "sha256": "047082720d598e78973f3ee94834f96d0bf3ad4c88ed0aea0f22eafb43758478",
+      "verified": true
+    },
+    {
+      "name": "SRWF_SATURN_PROLOGUE01_TRIAL01.zip.003",
+      "drive_id": "1S9K5UL3wDHYq-_8Q363B_mMavgnbBtCC",
+      "bytes": 94371840,
+      "sha256": "fb84d9e832411f76d15fb76808c269ece0abc342b78914c6d5919fc4c0243af1",
+      "verified": true
+    },
+    {
+      "name": "SRWF_SATURN_PROLOGUE01_TRIAL01.zip.004",
+      "drive_id": "1syzIER7pX8gjO8hrx27UT7uIlDTmyvyQ",
+      "bytes": 81517095,
+      "sha256": "21e54970c71680981f69aceb6e514041cfe340589d34fd279bc72c95366a7dad",
+      "verified": true
+    }
+  ],
+  "folder": "https://drive.google.com/drive/folders/1q8hSJaA9G0lm839igq2sKUgMqrqnL0Ct",
+  "build_commit": "08b636af0f058231d9fba665e547eb244e566502",
+  "scope": "F Rev B prologue only; hold Saturn R; battle skip and Final absent"
+}

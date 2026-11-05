@@ -1,0 +1,51 @@
+{
+  "scope": "First native enemy attack, fixed bypass diagnostic only",
+  "input": {
+    "input_sha256": "7b4060b21a3874deeb6c67c2b4a5594284f4f17c1f00c578cf9eb875e6aa397d",
+    "code_sha256": "6936930356b1ef60a63d449c465445d54c4163595a16d46e80d50a55c8b1cbb4",
+    "outputs": {
+      "normal": "12d5be899e4c7224117e593dee25173db592686c7dc905e437c14f31331a3eda",
+      "bypass": "14bf312d5dfc85d071ff8202a7a054a0525747b1e4837934dc67623df2968846"
+    },
+    "limits": [
+      "Fixed bypass diagnostic, no input or damage display",
+      "Both variants receive identical tracing and cache invalidation"
+    ]
+  },
+  "normal_after_sha256": "5d8d60a81e2af8cc3904e771728c45f3b172014f083792fd91f880aa45df91bd",
+  "bypass_after_sha256": "fdd1ebac119f18017906dfd6987c6e8fb80f89066d23163051ff736f40a592f1",
+  "calculation_calls": {
+    "normal": 1,
+    "bypass": 1
+  },
+  "commit_calls": {
+    "normal": 1,
+    "bypass": 1
+  },
+  "calculated_result_160bytes_equal": true,
+  "unit_table_equal": true,
+  "actor_table_equal": true,
+  "unit_table_sha256": "3a8966ae8d7732af22c32229a9d0899f9944809d62f9fbc6ed96732b57bfbe3c",
+  "actor_table_sha256": "9371cf6e17af4062ee6048e38095c9a05efc6409d509e6348c385ec98ba2b18b",
+  "changes": [
+    {
+      "actor": 0,
+      "hp_before": 7000,
+      "hp_after": 6445,
+      "en_before": 246,
+      "en_after": 250
+    },
+    {
+      "actor": 66,
+      "hp_before": 2600,
+      "hp_after": 1210,
+      "en_before": 50,
+      "en_after": 50
+    }
+  ],
+  "limits": [
+    "Native animation mutates 6 result bytes before commit; full precommit structures are not equal",
+    "No user button or map damage display yet",
+    "Single nonlethal hit exchange; other categories not established"
+  ]
+}

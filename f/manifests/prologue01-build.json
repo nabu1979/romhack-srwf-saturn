@@ -28,5 +28,11 @@
     "sha256": "6be98c622f10c2f64b6e8024332041e7688040d602af55cc6fdc3c63c229a9f4",
     "normal_equals_fast": true,
     "note": "Cold-boot adapter at 06003400; normal and R-held captures equal diagnostic PCM hash"
+  },
+  "chd_verification": {
+    "chd_sha256": "25014a589b8201a8c0b6c419e0dc762f1387b26115b322443549be9fe2a5974c",
+    "chd_bytes": 364631269,
+    "roundtrip_raw_sha256": "02f749e64f2ef8d54cbe4302055e9d1a5d9087a72a3a06aac98f2b957c92b378",
+    "chd_verify": true
   }
 }
