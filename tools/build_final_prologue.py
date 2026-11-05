@@ -13,17 +13,18 @@ def sha(p):
     with p.open('rb') as f:
         return hashlib.file_digest(f, 'sha256').hexdigest()
 
-def build(raw, code, expected_code_sha):
+def build(raw, code, expected_code_sha, *, input_address=0x06003444, extra_edits=()):
     if 'private' not in raw.resolve().parts:
         raise ValueError('expendable private raw extraction required')
     if sha(raw) != RAW_SHA or sha(code) != expected_code_sha:
         raise ValueError('unsupported input or adapter')
     payload = code.read_bytes()
-    if len(payload) != 124:
-        raise ValueError('expected 124-byte adapter')
-    edits = [(0x1400, bytes(124), payload),
+    if len(payload) not in (124,1024):
+        raise ValueError('expected prologue adapter or 1 KiB combined package')
+    edits = [(0x1400, bytes(len(payload)), payload),
              (24*2048+0xbbcb4-0x4000, struct.pack('>I',0x0607a79c),struct.pack('>I',0x06003400)),
-             (24*2048+0xb8c8c-0x4000, struct.pack('>I',0x0601ba48),struct.pack('>I',0x06003444))]
+             (24*2048+0xb8c8c-0x4000, struct.pack('>I',0x0601ba48),struct.pack('>I',input_address))]
+    edits.extend(extra_edits)
     changed = {}
     with raw.open('rb') as f:
         for offset, before, after in edits:
@@ -40,7 +41,7 @@ def build(raw, code, expected_code_sha):
             f.seek(lba*2352); f.write(sector)
     result = dict(source_sha256=RAW_SHA, adapter_sha256=expected_code_sha,
                   output_sha256=sha(raw), output_bytes=raw.stat().st_size,
-                  changed_sectors=sorted(changed), scope='Final V2.000 prologue only')
+                  changed_sectors=sorted(changed), scope='Final V2.000 prologue and battle skip' if extra_edits else 'Final V2.000 prologue only')
     raw.with_suffix('.build.json').write_text(json.dumps(result,indent=2)+'\n')
     return result
 

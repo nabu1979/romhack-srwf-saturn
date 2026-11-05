@@ -1,0 +1,105 @@
+{
+  "build": {
+    "trace": {
+      "state_base": 100678656,
+      "base": 100676864,
+      "symbols": {
+        "trace_calc": 100676864,
+        "trace_commit": 100676920
+      },
+      "bytes": 112,
+      "sha256": "7f0271421ca9eb5080e51ddeb9304b3bb514df811dd50c3f54b9924438558b01",
+      "source_sha256": "2d4f16276d220da1ca87b63ccb93a01a025ce443ddb9ac6d9667dc00c070e595"
+    },
+    "input": {
+      "state_base": 100679168,
+      "base": 100677120,
+      "symbols": {
+        "battle_condition": 100677348,
+        "enemy_input": 100677120,
+        "player_input": 100677472
+      },
+      "bytes": 544,
+      "sha256": "73d227e49300c0d4014e0a7af804eb06c46633e37d47bd536ae2c2b4ba0301c7",
+      "source_sha256": "e2944f96b2b0876196ed05e41a7c4feca4fe71f7653ec745ca1164204141c3b8"
+    }
+  },
+  "cases": {
+    "enemy": {
+      "normal": {
+        "state_sha256": "456c444eb48ea4c61c47a35a9859a3a2aa296ef368cbd6dc5a2af79a2bb852c3",
+        "calculation_count": 1,
+        "commit_count": 1,
+        "unit_table_sha256": "658e182e2fb0d3e582a23c26a8713b9f7c9b7774c48149ee61626920ae5514e7",
+        "actor_table_sha256": "ee939a553a72baaf6492451e9fc6ab36ceaaec79ee18ea0906bec0dd1fb26326",
+        "result_after_calc_sha256": "83e62b7809568842afa06decead6b2a42bcf9b2a8c934dea534c90e02688c909"
+      },
+      "skip": {
+        "state_sha256": "400803af0bd37bf9c2d632c2e24eb6bd27fbcb17248d2cba9ec4418c46ab9446",
+        "calculation_count": 1,
+        "commit_count": 1,
+        "unit_table_sha256": "658e182e2fb0d3e582a23c26a8713b9f7c9b7774c48149ee61626920ae5514e7",
+        "actor_table_sha256": "ee939a553a72baaf6492451e9fc6ab36ceaaec79ee18ea0906bec0dd1fb26326",
+        "result_after_calc_sha256": "83e62b7809568842afa06decead6b2a42bcf9b2a8c934dea534c90e02688c909"
+      },
+      "result_equal": true
+    },
+    "moved": {
+      "normal": {
+        "state_sha256": "c331a6d9c148229ff7b8be75f580715064e0f4c9982a867076a056f317c797a8",
+        "calculation_count": 1,
+        "commit_count": 1,
+        "unit_table_sha256": "f9e162a9dd366fdfc501540935a8294b958f005d18d05c78c28aac9f2264f70f",
+        "actor_table_sha256": "716ea1a9f7ccd26490ae08273fc39ef400d51af3880d446607eecd6be3065671",
+        "result_after_calc_sha256": "fd2c719ec377c899f93a0a302edf1aa37d6e84bed99e6f690ec21f5cbe77e1ab"
+      },
+      "skip": {
+        "state_sha256": "3e84c061531ea3960336d4570871f1990a33bc4b311a09ce327085d3f6ec327f",
+        "calculation_count": 1,
+        "commit_count": 1,
+        "unit_table_sha256": "f9e162a9dd366fdfc501540935a8294b958f005d18d05c78c28aac9f2264f70f",
+        "actor_table_sha256": "716ea1a9f7ccd26490ae08273fc39ef400d51af3880d446607eecd6be3065671",
+        "result_after_calc_sha256": "fd2c719ec377c899f93a0a302edf1aa37d6e84bed99e6f690ec21f5cbe77e1ab"
+      },
+      "result_equal": true
+    },
+    "evade": {
+      "normal": {
+        "state_sha256": "43d5ea5e24e375399898b850d9c1f3f1d03be1a76e2ef2407fbaae92a6030d11",
+        "calculation_count": 2,
+        "commit_count": 2,
+        "unit_table_sha256": "229686d3cf3c31cfb9178849da9a96507aba3ef503846415b38156adeace2f21",
+        "actor_table_sha256": "2e89617f412982500195c4fadbdf307424a64c35ef45ef4494b0081fd1304fe6",
+        "result_after_calc_sha256": "d93fe9a363fc500ffec2df5cedf2a7cd6433e8353a6e28bfdaa2a64f4731b5f7"
+      },
+      "skip": {
+        "state_sha256": "9d586dbe86dea4e2216d735c3d582342a9eb88051410dd5269180fe3dbcebe02",
+        "calculation_count": 2,
+        "commit_count": 2,
+        "unit_table_sha256": "229686d3cf3c31cfb9178849da9a96507aba3ef503846415b38156adeace2f21",
+        "actor_table_sha256": "2e89617f412982500195c4fadbdf307424a64c35ef45ef4494b0081fd1304fe6",
+        "result_after_calc_sha256": "d93fe9a363fc500ffec2df5cedf2a7cd6433e8353a6e28bfdaa2a64f4731b5f7"
+      },
+      "result_equal": true
+    },
+    "pre": {
+      "normal": {
+        "state_sha256": "c67bddd069e555422e1c44b858016e990078cba925316c9442184c30c6ee879b",
+        "calculation_count": 5,
+        "commit_count": 5,
+        "unit_table_sha256": "75b7f491ea10fac22fe35a428b757706bc0ad3226ae31be8154864155dd68731",
+        "actor_table_sha256": "d1eaa6f33b97d9e11c14db5a3bca91eca61369e16c36b94498688361348da1cf",
+        "result_after_calc_sha256": "dfc4d5e68a023b4ee51dc77d48feb3f4060767a34ae216ee189540ef21883154"
+      },
+      "skip": {
+        "state_sha256": "ebab6a27c5e641fa52802ebac3ee5bb7e90648158a396900bda2977492fe42e1",
+        "calculation_count": 5,
+        "commit_count": 5,
+        "unit_table_sha256": "75b7f491ea10fac22fe35a428b757706bc0ad3226ae31be8154864155dd68731",
+        "actor_table_sha256": "4809e9c77c599ee0270c9ca74511f90a7ecdd442255ae58c59659239b64aa1db",
+        "result_after_calc_sha256": "dfc4d5e68a023b4ee51dc77d48feb3f4060767a34ae216ee189540ef21883154"
+      },
+      "result_equal": true
+    }
+  }
+}

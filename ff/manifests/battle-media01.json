@@ -1,0 +1,36 @@
+{
+  "scope": "Prologue and guarded battle input; no map damage display yet",
+  "payload_sha256": "127a67e09406d2db888be8c4c5a927e92e35175f0530fdf5b804e23a35011c59",
+  "input": {
+    "state_base": 100677376,
+    "base": 100676736,
+    "symbols": {
+      "battle_condition": 100676964,
+      "enemy_input": 100676736,
+      "player_input": 100677088
+    },
+    "bytes": 544,
+    "sha256": "4808950b41a06829d69fc4864f1a980778bf4a5b4d6b4d7e440d0bc090077da1",
+    "source_sha256": "e2944f96b2b0876196ed05e41a7c4feca4fe71f7653ec745ca1164204141c3b8"
+  },
+  "runtime_state_address": "0x06003700",
+  "runtime_end": "0x06003800",
+  "extra_ram": false,
+  "media_written": true,
+  "media": {
+    "source_sha256": "ff7192abc112d5c969a0e236f5061fc6853234eedc350525c46c0548c57dfbdb",
+    "adapter_sha256": "127a67e09406d2db888be8c4c5a927e92e35175f0530fdf5b804e23a35011c59",
+    "output_sha256": "c4b00bb63f6528e70f67b79a1b009c5bbb9199214006e757fa450f260b3d3fe4",
+    "output_bytes": 520408224,
+    "changed_sectors": [
+      2,
+      385,
+      391
+    ],
+    "scope": "Final V2.000 prologue and battle skip"
+  },
+  "chd_sha256": "bd78308e42b143d8b8eb6a57d058008e0a3ca70fb72c1b10e40abaa98c3957ae",
+  "chd_bytes": 322811416,
+  "chd_verify": true,
+  "roundtrip_matches": true
+}
