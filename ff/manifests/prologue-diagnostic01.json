@@ -1,0 +1,44 @@
+{
+  "scope": "Final diagnostic state injection; not bootable media proof",
+  "core": "Beetle Saturn 1.32.1 Linux / Data only",
+  "adapter_sha256": "8ab33e1e0d43773c1276cd60307ef439fcea4ca3929d7d0df5bd77584abec7ad",
+  "adapter_bytes": 124,
+  "cases": {
+    "start": {
+      "state_sha256": "65d309cf3ded8fcc55d3c97f9aaba8e321392d6047efa58e20be3cf4dc747c82",
+      "y_fixed": -10092544,
+      "remaining": 730,
+      "vm_operand": "0x20227353"
+    },
+    "normal": {
+      "state_sha256": "011934c4060c9041866e0fc42e0137aec66a7ee882ebd504c7b9b651917a351e",
+      "y_fixed": -5701632,
+      "remaining": 663,
+      "vm_operand": "0x20227350"
+    },
+    "fast": {
+      "state_sha256": "95d1a4cd380c09be05338654f14f78f57cb313033dc423823256f2a8093f54bc",
+      "y_fixed": 16252928,
+      "remaining": 328,
+      "vm_operand": "0x20227350"
+    },
+    "released": {
+      "state_sha256": "547900a5919b99ebb22ff0479f10ebea66f4ad7b06302f876bd183e5c586d7fd",
+      "y_fixed": 17104896,
+      "remaining": 315,
+      "vm_operand": "0x20227353"
+    },
+    "natural": {
+      "state_sha256": "683b8c5d50f0276937ce572ef291e6d23271e60c0ba4959fc4e026d9dcf7eefa",
+      "y_fixed": 59768832,
+      "remaining": 0,
+      "vm_operand": "0x2021f23e"
+    }
+  },
+  "pcm": {
+    "frames": 600,
+    "sample_frames": 442282,
+    "sha256": "8e250e09a092b60c0dfc9931e2e962d4acd85d2f6447cfa5ea5a5c34753f8f7a",
+    "normal_fast_identical": true
+  }
+}

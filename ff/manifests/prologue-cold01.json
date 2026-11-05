@@ -1,0 +1,39 @@
+{
+  "core": "Beetle Saturn 1.32.1 Linux / Data only",
+  "cold_boot": true,
+  "cases": {
+    "prologue": {
+      "sha256": "8ac85d694013566c8108931b9f0bff06d9d95116e0a283ab3dff00d78d7ff818",
+      "y_fixed": -10092544,
+      "remaining": 730,
+      "vm_operand": "0x20227353",
+      "adapter_matches": true
+    },
+    "fast": {
+      "sha256": "be1304819b92bb9195f1cbc47e41d49ff548a48c4d45ee00bf9c97db8f55f231",
+      "y_fixed": 16252928,
+      "remaining": 328,
+      "vm_operand": "0x20227350",
+      "adapter_matches": true
+    },
+    "released": {
+      "sha256": "8e82b5e69d3f232714db60c67a23a693fc087c3ae9d43d7e5dcfb74abca1da9c",
+      "y_fixed": 17104896,
+      "remaining": 315,
+      "vm_operand": "0x20227353",
+      "adapter_matches": true
+    },
+    "natural": {
+      "sha256": "f5f175952f623aa9c3db66e617abbee3512fb01663ff7118e7d3108637839302",
+      "y_fixed": 59768832,
+      "remaining": 0,
+      "vm_operand": "0x2021f23e",
+      "adapter_matches": true
+    },
+    "a_exit": {
+      "state_sha256": "cf292dd9d471885ee6286b725f7a02871e18339a94813e78b3b3b19e8f2d672c",
+      "character_confirmation_visible": true
+    }
+  },
+  "android_acceptance": false
+}

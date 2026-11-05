@@ -1,0 +1,17 @@
+{
+  "source_sha256": "ff7192abc112d5c969a0e236f5061fc6853234eedc350525c46c0548c57dfbdb",
+  "adapter_sha256": "8ab33e1e0d43773c1276cd60307ef439fcea4ca3929d7d0df5bd77584abec7ad",
+  "output_sha256": "ca81da67b0442000f94da448cc89a22a7f559edeff408d7a64de694d9226397a",
+  "output_bytes": 520408224,
+  "changed_sectors": [
+    2,
+    385,
+    391
+  ],
+  "scope": "Final V2.000 prologue only",
+  "chd_sha256": "3301a2ec566355cb44b6f4aa752c0745c3edb5ceb661ecd641a08c2ee06792d4",
+  "chd_bytes": 322811086,
+  "chd_verify": true,
+  "roundtrip_raw_sha256": "ca81da67b0442000f94da448cc89a22a7f559edeff408d7a64de694d9226397a",
+  "roundtrip_matches": true
+}
