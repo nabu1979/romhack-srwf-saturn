@@ -1,0 +1,63 @@
+{
+  "chd_sha256": "30416a6c54c75c73f2678b0a39eed60bfe333036d7e5dc97c70642a520bf1d75",
+  "chd_bytes": 322812636,
+  "zip_sha256": "bcded0e04461a97bea5dbc3372ff0978e502fee255551b512701c64bc2f94567",
+  "zip_bytes": 322814743,
+  "zip_crc_verified": true,
+  "zip_chd_sha256_verified": true,
+  "parts": [
+    {
+      "name": "SRWFF_SATURN_BATTLE_SKIP02_TRIAL01.zip.001",
+      "size": 94371840,
+      "sha256": "224dd82f6de80d6a0e6f9e3268e0cef6f3aa6c0be2c2e38e3bfc6058c9b184de"
+    },
+    {
+      "name": "SRWFF_SATURN_BATTLE_SKIP02_TRIAL01.zip.002",
+      "size": 94371840,
+      "sha256": "1c62e7775dafa41d907d9734a75aa5ca7b169794bfd982671ce1b358c81f6a56"
+    },
+    {
+      "name": "SRWFF_SATURN_BATTLE_SKIP02_TRIAL01.zip.003",
+      "size": 94371840,
+      "sha256": "08255f390525809f5e10d3c09cbf6a54b31efb067a839c5a786de67784d16176"
+    },
+    {
+      "name": "SRWFF_SATURN_BATTLE_SKIP02_TRIAL01.zip.004",
+      "size": 39699223,
+      "sha256": "d1dd4db44ddfa999801e7e3a42de64adaff1903ff80cc1dbc75b88752bc64a84"
+    }
+  ],
+  "readback": [
+    {
+      "name": "SRWFF_SATURN_BATTLE_SKIP02_TRIAL01.zip.001",
+      "drive_id": "1nINHvEJWTGFp1VV-4RNl5SNf13-fqAkc",
+      "bytes": 94371840,
+      "sha256": "224dd82f6de80d6a0e6f9e3268e0cef6f3aa6c0be2c2e38e3bfc6058c9b184de",
+      "verified": true
+    },
+    {
+      "name": "SRWFF_SATURN_BATTLE_SKIP02_TRIAL01.zip.002",
+      "drive_id": "1I_WZneZoONUxp1dhi_nhYofGH5Z2ewoY",
+      "bytes": 94371840,
+      "sha256": "1c62e7775dafa41d907d9734a75aa5ca7b169794bfd982671ce1b358c81f6a56",
+      "verified": true
+    },
+    {
+      "name": "SRWFF_SATURN_BATTLE_SKIP02_TRIAL01.zip.003",
+      "drive_id": "1cqtdQHkpmfbx9uX4_ZSJoShvbU7fJhLl",
+      "bytes": 94371840,
+      "sha256": "08255f390525809f5e10d3c09cbf6a54b31efb067a839c5a786de67784d16176",
+      "verified": true
+    },
+    {
+      "name": "SRWFF_SATURN_BATTLE_SKIP02_TRIAL01.zip.004",
+      "drive_id": "1s-UVLPcVjo5_crpOWYi3SwQSnqh3eW3Y",
+      "bytes": 39699223,
+      "sha256": "d1dd4db44ddfa999801e7e3a42de64adaff1903ff80cc1dbc75b88752bc64a84",
+      "verified": true
+    }
+  ],
+  "folder": "https://drive.google.com/drive/folders/1V5eC77BESGlyTCLlITJJNWMTwjBmFPJZ",
+  "build_commit": "ae23cfe996e3218f102cf66641e475d93bb2ec77",
+  "scope": "R prologue, X battle skip with damage, MISS and HP results; cold boot verified; Android acceptance pending"
+}

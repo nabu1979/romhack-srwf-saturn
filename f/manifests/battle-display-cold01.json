@@ -1,0 +1,70 @@
+{
+  "title": "f",
+  "result_state_sha256": "2a28be31a24401b31658a930b0ecf5d16ff5a5b44dcad9a23910f883a05cf210",
+  "control_state_sha256": "408ac8b9f82577b405d6defc256028a254cfeaa254f0f514179df9d52e0725da",
+  "tables": {
+    "units": {
+      "equal": true,
+      "result_sha256": "ca1780b2707f8c518d11b120571062c38b73e9bf7870a36d1ca54c7191d7604d",
+      "control_sha256": "ca1780b2707f8c518d11b120571062c38b73e9bf7870a36d1ca54c7191d7604d",
+      "different_offsets": [],
+      "cursor_blink_only": false
+    },
+    "actors": {
+      "equal": true,
+      "result_sha256": "65edbec05dbd8a1230114df798fc4ab15cb01bbf4c0d45d7fae2f397114ded52",
+      "control_sha256": "65edbec05dbd8a1230114df798fc4ab15cb01bbf4c0d45d7fae2f397114ded52",
+      "different_offsets": [],
+      "cursor_blink_only": false
+    },
+    "pilots": {
+      "equal": true,
+      "result_sha256": "7d6f94a316c387ac07c1738ad86fd38d19355e9ee36eea518bbe16ef1b61e297",
+      "control_sha256": "7d6f94a316c387ac07c1738ad86fd38d19355e9ee36eea518bbe16ef1b61e297",
+      "different_offsets": [],
+      "cursor_blink_only": false
+    },
+    "resources": {
+      "equal": true,
+      "result_sha256": "ca6dbe48e92955472c6f65795f0c3698001a024d4e501d42aad0a6b96b94231d",
+      "control_sha256": "ca6dbe48e92955472c6f65795f0c3698001a024d4e501d42aad0a6b96b94231d",
+      "different_offsets": [],
+      "cursor_blink_only": false
+    }
+  },
+  "combat_tables_equal": true,
+  "capacity_faults": 0,
+  "display_finished": true,
+  "boot": "New CHD cold boot; no prior emulator execution state loaded",
+  "battery_save_only": false,
+  "active_state_sha256": "6f6b4b333685cb860610c1fddd897923d148d9a324e4bde6c7d71ed5bd46c60c",
+  "code_loaded_exact": true,
+  "prior_prologue_and_input_code_unchanged": true,
+  "accepted_skips": 1,
+  "skipped_branches": 1,
+  "active_sides": [
+    [
+      3500,
+      3500,
+      770,
+      0,
+      0
+    ],
+    [
+      5300,
+      5300,
+      484,
+      0,
+      69
+    ]
+  ],
+  "side_field_order": [
+    "hp",
+    "maximum_hp",
+    "damage",
+    "miss",
+    "actor"
+  ],
+  "core": "Beetle Saturn 1.32.1 / Data only",
+  "android_acceptance": false
+}

@@ -1,0 +1,41 @@
+{
+  "build": {
+    "title": "f",
+    "experimental": true,
+    "source_sha256": "c63f312a9baec40c152ea478c593ac93ee528bedbcee053c653172973be0e58d",
+    "config_sha256": "c3aa6e8d78a21d14cb0162a4691ef18647a6e07f5819672c786b5e7ecd7d61fc",
+    "base_adapter_sha256": "98645d07aa285df77161b39444ceb3c7b31d8f8eb32ad8d6f2d243c884aad5b6",
+    "code_sha256": "a7c04f025f4f7966983e84d94f5c61ba0828e459345015a4599a73422ae81866",
+    "code_bytes": 1532,
+    "entry": 100678036,
+    "code_base": 100677632,
+    "state_base": 100679424,
+    "runtime_end": 100679680,
+    "ip_read_bytes": 8192,
+    "payload_sha256": "7d63afe3a257f3e5d632d1d3d08be68596d8e7c39bd8775af2f1414bc3c9d667"
+  },
+  "media": {
+    "title": "f",
+    "source_sha256": "c198a93007d46161abe769b6f579f01cae89e23737c0a2ff38ec314d43b3adf8",
+    "output_sha256": "3f94ece8d5f85b8223b5d5f4a1c90f70a7a13f131e4b803b7a1bd3938e1308dc",
+    "output_bytes": 578512032,
+    "changed_sectors": [
+      0,
+      2,
+      3,
+      372,
+      373,
+      378
+    ],
+    "payload_sha256": "7d63afe3a257f3e5d632d1d3d08be68596d8e7c39bd8775af2f1414bc3c9d667",
+    "ip_read_bytes": 8192,
+    "entry": 100678036,
+    "runtime_end": "0x06004000"
+  },
+  "roundtrip": {
+    "sha256": "3f94ece8d5f85b8223b5d5f4a1c90f70a7a13f131e4b803b7a1bd3938e1308dc",
+    "bytes": 578512032,
+    "matches_built_raw": true
+  },
+  "chd_verify": true
+}

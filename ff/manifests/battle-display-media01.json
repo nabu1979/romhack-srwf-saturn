@@ -1,0 +1,40 @@
+{
+  "build": {
+    "title": "ff",
+    "experimental": true,
+    "source_sha256": "c63f312a9baec40c152ea478c593ac93ee528bedbcee053c653172973be0e58d",
+    "config_sha256": "1fdd045874fb4ae711c9d7b32facbae54472ef45f9b1a8e055071ebd92e859b9",
+    "base_adapter_sha256": "127a67e09406d2db888be8c4c5a927e92e35175f0530fdf5b804e23a35011c59",
+    "code_sha256": "9987cc8ffff1666dbb2870d6654f88da02e27ed5cfb7d5ee956c3c54161355e4",
+    "code_bytes": 1532,
+    "entry": 100678036,
+    "code_base": 100677632,
+    "state_base": 100679424,
+    "runtime_end": 100679680,
+    "ip_read_bytes": 8192,
+    "payload_sha256": "1b1e800b8f3eabc71bb06e701056d98c17d8aa596e676acbedf4751be751259d"
+  },
+  "media": {
+    "title": "ff",
+    "source_sha256": "ff7192abc112d5c969a0e236f5061fc6853234eedc350525c46c0548c57dfbdb",
+    "output_sha256": "fad136733570e47bff547345110c496d908eebd117d974c4f23ca67886720d49",
+    "output_bytes": 520408224,
+    "changed_sectors": [
+      0,
+      2,
+      3,
+      385,
+      391
+    ],
+    "payload_sha256": "1b1e800b8f3eabc71bb06e701056d98c17d8aa596e676acbedf4751be751259d",
+    "ip_read_bytes": 8192,
+    "entry": 100678036,
+    "runtime_end": "0x06004000"
+  },
+  "roundtrip": {
+    "sha256": "fad136733570e47bff547345110c496d908eebd117d974c4f23ca67886720d49",
+    "bytes": 520408224,
+    "matches_built_raw": true
+  },
+  "chd_verify": true
+}

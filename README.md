@@ -6,11 +6,15 @@ PS版とは別repoで管理し、サターン版FとF完結編はこのrepo内�
 
 ## 現在地
 
-戦闘スキップのHPバー・ダメージ・MISS表示をF／完結編に追加中。[実装・対照試験](reproduction/BUILD_BATTLE_DISPLAY.md)。診断ステートでの表示と戦闘結果一致を確認し、通常起動版への組込みを進めている。下記BATTLE_SKIP01は結果表示追加前の配布版。
+2026-11-05：**BATTLE_SKIP02_TRIAL01**で、Xスキップにダメージ数値・HPバー減少・残りHP・MISS表示を追加。攻撃と反撃を順に表示し、元のゲームの処理で結果を確定する。F・完結編とも新CHDの通常起動から確認し、通常A戦闘とのHP／EN・パイロット・資源の結果一致を確認した。R保持のプロローグ早送りも含む。
 
-2026-11-05：Fのプロローグ早送りと戦闘スキップを統合し、通常起動から第1話のXスキップ・通常Aとの結果一致を確認。[統合試験版（Drive）](https://drive.google.com/drive/folders/1g0eGyTDrO2V7nQnzRvBTsyLS2udABHEe)は4分割ZIP、全part読戻し照合済み。R保持でプロローグ約6倍、戦闘確認でXを新しく押すと演出省略、Aは通常戦闘。[入力試験](f/tests/BATTLE_INPUT.md)・[生成手順](reproduction/BUILD_F_BATTLE.md)。マップ上の専用ダメージ表示、Android実機受入、特殊戦闘の網羅は残っている。
+- [Fの試験版（Drive）](https://drive.google.com/drive/folders/1GIK_JwOQwuV9L9FIrITPRnrDP91aFxJj)
+- [完結編の試験版（Drive）](https://drive.google.com/drive/folders/1V5eC77BESGlyTCLlITJJNWMTwjBmFPJZ)
+- [実装・検証・生成手順](reproduction/BUILD_BATTLE_DISPLAY.md)
 
-完結編も戦闘スキップとプロローグ早送りを統合し、通常起動から確認。[完結編統合試験版（Drive）](https://drive.google.com/drive/folders/1-akpIeElcwYsjHwL932FNwbsLARzTNfr)。[完結編の状況](ff/README.md)を参照。
+各タイトル4分割ZIP。全partを同じフォルダに置き、`.zip.001`から展開する。ダウンロード時に余分な`.zip`が付いた場合は元の名前へ戻す。ゲーム内セーブを保存して新CHDを通常起動する。旧ステートには旧コードが含まれる。
+
+Android実機受入と特殊戦闘の網羅確認は残る。BATTLE_SKIP01は結果表示追加前の旧版。
 
 ユーザーの対象環境はAndroid RetroArch／Beetle Saturn。現在の操作はサターンのR・X・A。PS版のDuckStation設定やボタンをサターン版の条件にはしない。
 
@@ -30,4 +34,4 @@ Fで原版のプロローグと通常戦闘の流れを確認し、早送り・�
 
 ## 参照
 
-[PS版repoのREADME](https://github.com/nabu1979/romhack-srwf-rebuild/blob/main/README.md)と[PS版F完結編の記録](https://github.com/nabu1979/romhack-srwf-rebuild/blob/main/docs/F_FINAL_PORT.md)を機能・試験観点の参考にする。PS版ではマップ上の戦闘結果表示と、BGM速度を保つプロローグ早送りの記録がある。サターン版での成立は未確認で、コード・アドレス・描画処理をそのまま移植する前提にはしない。
+[PS版repoのREADME](https://github.com/nabu1979/romhack-srwf-rebuild/blob/main/README.md)と[PS版F完結編の記録](https://github.com/nabu1979/romhack-srwf-rebuild/blob/main/docs/F_FINAL_PORT.md)を機能・試験観点の参考にする。PS版ではマップ上の戦闘結果表示と、BGM速度を保つプロローグ早送りの記録がある。サターン版は独自のSH-2実装と元のSGL描画処理を使用し、PS版のコード・アドレス・GPU処理をそのまま流用していない。

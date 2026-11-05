@@ -1,5 +1,10 @@
 # サターン版F完結編
 
+## 最新版：BATTLE_SKIP02_TRIAL01
+
+Xスキップ時にダメージ・MISS・HPバー減少・残りHPを表示し、反撃があれば続けて表示する。[完結編用Drive試験版](https://drive.google.com/drive/folders/1V5eC77BESGlyTCLlITJJNWMTwjBmFPJZ)。[共通実装と確認範囲](../reproduction/BUILD_BATTLE_DISPLAY.md)・[通常起動からの対照結果](manifests/battle-display-cold01.json)。下記BATTLE_SKIP01の記録は表示追加前の履歴。
+
+
 ## 現在地
 
 プロローグ早送りと戦闘スキップを統合。戦闘確認で新しくXを押すと演出を省略し、Aは通常戦闘。プロローグはR保持で約6倍。

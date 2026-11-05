@@ -1,5 +1,10 @@
 # サターン版F
 
+## 最新版：BATTLE_SKIP02_TRIAL01
+
+Xスキップ時にダメージ・MISS・HPバー減少・残りHPを表示し、反撃があれば続けて表示する。[F用Drive試験版](https://drive.google.com/drive/folders/1GIK_JwOQwuV9L9FIrITPRnrDP91aFxJj)。[共通実装と確認範囲](../reproduction/BUILD_BATTLE_DISPLAY.md)・[通常起動からの対照結果](manifests/battle-display-cold01.json)。下記BATTLE_SKIP01の記録は表示追加前の履歴。
+
+
 ## 現在地
 
 プロローグ早送り候補を実装。Rを押している間、本文スクロールを約6倍にする。通常起動・解除・自然終了を確認。[解析](analysis/PROLOGUE.md)・[試験](tests/PROLOGUE01.md)・[生成手順](../reproduction/BUILD_F_PROLOGUE.md)。戦闘スキップは私有ステートで反撃・移動前攻撃のX受付と通常A対照まで確認。[入力試験](tests/BATTLE_INPUT.md)。移動後攻撃・防御・回避も通常Aと比較し、通常起動する媒体への組込みまで完了。専用のマップ上ダメージ表示は未実装。
