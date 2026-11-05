@@ -1,0 +1,63 @@
+{
+  "chd_sha256": "bd78308e42b143d8b8eb6a57d058008e0a3ca70fb72c1b10e40abaa98c3957ae",
+  "chd_bytes": 322811416,
+  "zip_sha256": "687594934ef51b3bdcb4a47b2b2c3c8e3fe58081890c18ffcef881e1b9f97daf",
+  "zip_bytes": 322813341,
+  "zip_crc_verified": true,
+  "zip_chd_sha256_verified": true,
+  "parts": [
+    {
+      "name": "SRWFF_SATURN_BATTLE_SKIP01_TRIAL01.zip.001",
+      "size": 94371840,
+      "sha256": "f9e077f0e3ae093c72f8ccdb0c78037cee9a24568d5aeaacd12390f076b72786"
+    },
+    {
+      "name": "SRWFF_SATURN_BATTLE_SKIP01_TRIAL01.zip.002",
+      "size": 94371840,
+      "sha256": "abf8dab78afc4697190f6d7ff6fc3b4ad0670ee4273e14c6df47d6a74fbefeae"
+    },
+    {
+      "name": "SRWFF_SATURN_BATTLE_SKIP01_TRIAL01.zip.003",
+      "size": 94371840,
+      "sha256": "500bf28bad6194b7e77000574c878e85356880d042c05c80c6daeb6a8603720d"
+    },
+    {
+      "name": "SRWFF_SATURN_BATTLE_SKIP01_TRIAL01.zip.004",
+      "size": 39697821,
+      "sha256": "0cd24f665f277f9af998ce41a93bed6f5cabc77fe4b2dcd61261cb1bab80889f"
+    }
+  ],
+  "readback": [
+    {
+      "name": "SRWFF_SATURN_BATTLE_SKIP01_TRIAL01.zip.001",
+      "drive_id": "1K9mBFgr7Dun-fy7sVbk3dQHz9rSeFUMe",
+      "bytes": 94371840,
+      "sha256": "f9e077f0e3ae093c72f8ccdb0c78037cee9a24568d5aeaacd12390f076b72786",
+      "verified": true
+    },
+    {
+      "name": "SRWFF_SATURN_BATTLE_SKIP01_TRIAL01.zip.002",
+      "drive_id": "1vClMA9Y5fvzxP3mcXv_6VcFiUudcK9Ex",
+      "bytes": 94371840,
+      "sha256": "abf8dab78afc4697190f6d7ff6fc3b4ad0670ee4273e14c6df47d6a74fbefeae",
+      "verified": true
+    },
+    {
+      "name": "SRWFF_SATURN_BATTLE_SKIP01_TRIAL01.zip.003",
+      "drive_id": "1rmlwUqzZ2DL3tS2yGQ5YF11wUNtp_GeM",
+      "bytes": 94371840,
+      "sha256": "500bf28bad6194b7e77000574c878e85356880d042c05c80c6daeb6a8603720d",
+      "verified": true
+    },
+    {
+      "name": "SRWFF_SATURN_BATTLE_SKIP01_TRIAL01.zip.004",
+      "drive_id": "1p5-jshuBW-KPYEr_IU-rtFQq59xjqug-",
+      "bytes": 39697821,
+      "sha256": "0cd24f665f277f9af998ce41a93bed6f5cabc77fe4b2dcd61261cb1bab80889f",
+      "verified": true
+    }
+  ],
+  "folder": "https://drive.google.com/drive/folders/1-akpIeElcwYsjHwL932FNwbsLARzTNfr",
+  "build_commit": "76e51c519975b40f07dd99868ed783e6adba5138",
+  "scope": "Final V2.000 guarded X battle skip and R prologue fast-forward; no dedicated map damage display"
+}

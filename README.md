@@ -6,9 +6,9 @@ PS版とは別repoで管理し、サターン版FとF完結編はこのrepo内�
 
 ## 現在地
 
-2026-11-05：Fのプロローグ早送りと戦闘スキップを統合し、通常起動から第1話のXスキップ・通常Aとの結果一致を確認。[統合試験版（Drive）](https://drive.google.com/drive/folders/1g0eGyTDrO2V7nQnzRvBTsyLS2udABHEe)は4分割ZIP、全part読戻し照合済み。R保持でプロローグ約6倍、戦闘確認でXを新しく押すと演出省略、Aは通常戦闘。[入力試験](f/tests/BATTLE_INPUT.md)・[生成手順](reproduction/BUILD_F_BATTLE.md)。マップ上の専用ダメージ表示、Android実機受入、特殊戦闘の網羅、完結編の戦闘スキップは残っている。
+2026-11-05：Fのプロローグ早送りと戦闘スキップを統合し、通常起動から第1話のXスキップ・通常Aとの結果一致を確認。[統合試験版（Drive）](https://drive.google.com/drive/folders/1g0eGyTDrO2V7nQnzRvBTsyLS2udABHEe)は4分割ZIP、全part読戻し照合済み。R保持でプロローグ約6倍、戦闘確認でXを新しく押すと演出省略、Aは通常戦闘。[入力試験](f/tests/BATTLE_INPUT.md)・[生成手順](reproduction/BUILD_F_BATTLE.md)。マップ上の専用ダメージ表示、Android実機受入、特殊戦闘の網羅は残っている。
 
-完結編もプロローグ早送りを通常起動から確認。[完結編の状況](ff/README.md)を参照。
+完結編も戦闘スキップとプロローグ早送りを統合し、通常起動から確認。[完結編統合試験版（Drive）](https://drive.google.com/drive/folders/1-akpIeElcwYsjHwL932FNwbsLARzTNfr)。[完結編の状況](ff/README.md)を参照。
 
 ユーザーの対象環境はAndroid RetroArch／Beetle Saturn。現在の操作はサターンのR・X・A。PS版のDuckStation設定やボタンをサターン版の条件にはしない。
 

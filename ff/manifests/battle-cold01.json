@@ -1,0 +1,167 @@
+{
+  "cold_boot": true,
+  "core": "Beetle Saturn 1.32.1 Linux / Data only",
+  "native_battery_save_loaded": true,
+  "old_execution_state_loaded": false,
+  "cases": {
+    "intermission": {
+      "state_sha256": "3019a2148d196e1b3850b427b1b8a548b930297850481c7497a2d8871219389b",
+      "admission": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_calc_commit": "060692a80606a66c",
+      "adapter_matches": true,
+      "units_sha256": "c8531f77f3cc6ee8a0b5fdd7380be0d0a87acb7155eadc8d4e7a37204b8956c2",
+      "actors_sha256": "c483d1c3f59bdd62362680440bd0c2043b4857b1df233bd90e692401c9883269",
+      "pilots_sha256": "55ebfd4fe2022a49148d1a624e8b75b1c5f4454a2f45b109eb58c766f88dd7fe",
+      "resources_sha256": "9b1032fdd446f161892871580f0a35f04c39759b8a804e2cf6218aeb267c805d"
+    },
+    "map-start": {
+      "state_sha256": "45192696a129293d753296234b5184d6b10bc7a7487a7d909482bac05ac49b18",
+      "admission": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_calc_commit": "060692a80606a66c",
+      "adapter_matches": true,
+      "units_sha256": "c367ead2ea3fb595855dada9493c4b059fc32ced267d829cb7799eb5f3953d1d",
+      "actors_sha256": "97cc772923c5fe945216531f7a0d9919cca1d6a1449eae6ce8760c5be5efb2a1",
+      "pilots_sha256": "bb020841d61c211d376211dcb23cb3d060fad3a7f83435906e8a241e32bfc1f3",
+      "resources_sha256": "0c46e67bbd933aecd6fc1aeceeef10c2626d178d3e1976518dbdde4d0eaf068a"
+    },
+    "player-confirm": {
+      "state_sha256": "14dc1c01e1df5d83da746f012a756a2d7f30c0696a3acc9577dd93b5a73a5394",
+      "admission": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_calc_commit": "060692a80606a66c",
+      "adapter_matches": true,
+      "units_sha256": "5f89c482b7afe103a33a6b2da6628edbe0515bbda4f17264e1ba4f28668d5dc1",
+      "actors_sha256": "8cd3850bb0e8bff9304d3920ef020534627049d21da74495a782d9494895daa4",
+      "pilots_sha256": "bb020841d61c211d376211dcb23cb3d060fad3a7f83435906e8a241e32bfc1f3",
+      "resources_sha256": "0c46e67bbd933aecd6fc1aeceeef10c2626d178d3e1976518dbdde4d0eaf068a"
+    },
+    "player-x": {
+      "state_sha256": "d81dbce257272a4cb4090621bef4f5d64bdf6ae8652d1240d66e48c31d0270bc",
+      "admission": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "native_calc_commit": "060692a80606a66c",
+      "adapter_matches": true,
+      "units_sha256": "f9e162a9dd366fdfc501540935a8294b958f005d18d05c78c28aac9f2264f70f",
+      "actors_sha256": "716ea1a9f7ccd26490ae08273fc39ef400d51af3880d446607eecd6be3065671",
+      "pilots_sha256": "18ed2010e10280cfe1fae2cc8cbebd519438e2fdf3d3171f8a60acfe81812696",
+      "resources_sha256": "9aee2f35fec83bd091ed6925f1370d69ffbd86ca56d759f1e629126b7cd7764a"
+    },
+    "player-a": {
+      "state_sha256": "bbcf34add124e690f43a87160f47422bf85db5c0eca7f15115875698c74e755c",
+      "admission": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_calc_commit": "060692a80606a66c",
+      "adapter_matches": true,
+      "units_sha256": "f9e162a9dd366fdfc501540935a8294b958f005d18d05c78c28aac9f2264f70f",
+      "actors_sha256": "34c6641ff5f22dd04793c62746c921509d5a4e9fc37f2ad09b9b2113f2f414e2",
+      "pilots_sha256": "18ed2010e10280cfe1fae2cc8cbebd519438e2fdf3d3171f8a60acfe81812696",
+      "resources_sha256": "9aee2f35fec83bd091ed6925f1370d69ffbd86ca56d759f1e629126b7cd7764a"
+    },
+    "enemy-confirm": {
+      "state_sha256": "e0cd96e141310fc53ba2bcc8bffb9ddeb40e49a5b9101570fb5fea240d066f68",
+      "admission": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_calc_commit": "060692a80606a66c",
+      "adapter_matches": true,
+      "units_sha256": "64198f6c8f68534f09ae943e3952b2c6628c4be75020f85c24ffcf1bc84cb0e2",
+      "actors_sha256": "ac513f2d8501411b11ec78eeccdeba3750cedc81bdf03dcededdf1f1b6fb3c09",
+      "pilots_sha256": "bb020841d61c211d376211dcb23cb3d060fad3a7f83435906e8a241e32bfc1f3",
+      "resources_sha256": "e1de32464fe821d4407cbe893d6c7e9181bd55b23a637f929d0d4d4df3b35a20"
+    },
+    "enemy-x": {
+      "state_sha256": "0a95b95ea2e8771c52c341df48cb89195a41abce9d04eea954fbef0778e967ad",
+      "admission": [
+        0,
+        1,
+        1,
+        1,
+        6,
+        6
+      ],
+      "native_calc_commit": "060692a80606a66c",
+      "adapter_matches": true,
+      "units_sha256": "658e182e2fb0d3e582a23c26a8713b9f7c9b7774c48149ee61626920ae5514e7",
+      "actors_sha256": "ee939a553a72baaf6492451e9fc6ab36ceaaec79ee18ea0906bec0dd1fb26326",
+      "pilots_sha256": "2645b3203031c0b47fd2905ba66926f2348a8e4019c3740239c2460ef2871175",
+      "resources_sha256": "41bf2883406eb99051bb6287bb2404d4a29939138e0bfdd31aa3fd93c55509e8"
+    },
+    "enemy-a": {
+      "state_sha256": "d1ba71b99e3b77c9b9a306e6ff6e5c330a7715b83d7103e388a37855e1f14159",
+      "admission": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_calc_commit": "060692a80606a66c",
+      "adapter_matches": true,
+      "units_sha256": "658e182e2fb0d3e582a23c26a8713b9f7c9b7774c48149ee61626920ae5514e7",
+      "actors_sha256": "ee939a553a72baaf6492451e9fc6ab36ceaaec79ee18ea0906bec0dd1fb26326",
+      "pilots_sha256": "2645b3203031c0b47fd2905ba66926f2348a8e4019c3740239c2460ef2871175",
+      "resources_sha256": "41bf2883406eb99051bb6287bb2404d4a29939138e0bfdd31aa3fd93c55509e8"
+    }
+  },
+  "android_acceptance": false,
+  "actor_difference": [
+    {
+      "address": "0x20201aa3",
+      "normal": 200,
+      "skip": 136
+    }
+  ],
+  "actor_difference_explanation": "selected actor +3 bit6; same native idle blink as diagnostic case",
+  "combined_prologue_check": {
+    "start": {
+      "state_sha256": "b1b9e73eac78fba5da7cce9682f86e12fce5cd2a1f05af79db37bf7dce7ba7f9",
+      "y_fixed": -10092544,
+      "remaining": 730,
+      "vm": "0x20227353"
+    },
+    "fast": {
+      "state_sha256": "9deb85475cfa7aeef4b4ae5575336e9a53c6b9223a72a5cc695edac34e19a5e8",
+      "y_fixed": 16252928,
+      "remaining": 328,
+      "vm": "0x20227350"
+    }
+  }
+}

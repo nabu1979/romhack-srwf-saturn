@@ -1,6 +1,6 @@
 # ビルド・再現・配布情報
 
-Fのプロローグ候補は[生成手順](BUILD_F_PROLOGUE.md)を参照。戦闘スキップと完結編のビルドはまだない。
+統合版の生成は[F](BUILD_F_BATTLE.md)・[完結編](BUILD_FINAL_BATTLE.md)を参照。プロローグ単体の手順も[F](BUILD_F_PROLOGUE.md)・[完結編](BUILD_FINAL_PROLOGUE.md)に残す。
 
 実装時にはタイトルごとに次を揃える。
 
@@ -10,6 +10,6 @@ Fのプロローグ候補は[生成手順](BUILD_F_PROLOGUE.md)を参照。戦�
 4. 検証：通常起動からの再現手順と、[比較試験](../evidence/README.md)へのリンク。
 5. 配布版：版名、対応媒体、操作方法、確認済み範囲、既知の問題、配布先と内容の照合結果。
 
-Fの識別情報は `f/manifests/`、F完結編は `ff/manifests/` に分ける。媒体形式や配布方式は対象環境の確認後に決める。原本そのものではなく、識別情報と自作の再現手順をrepoに残す。
+Fの識別情報は `f/manifests/`、F完結編は `ff/manifests/` に分ける。現在はCHDを4分割ZIPにまとめ、非公開Driveで配布する。原本そのものではなく、識別情報と自作の再現手順をrepoに残す。
 
 [プロジェクト入口](../README.md)

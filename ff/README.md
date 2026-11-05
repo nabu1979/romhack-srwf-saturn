@@ -2,9 +2,11 @@
 
 ## 現在地
 
-原版の通常起動とプロローグをBeetle Saturn 1.32.1 / Data onlyで確認。Fとの対応箇所を解析し、プロローグ早送りを媒体へ組み込み、通常起動・R保持・解除・自然終了・A終了を確認。[初期対応表](analysis/INITIAL_MAPPING.md)・[診断手順](tests/PROLOGUE01.md)。戦闘スキップは未実装。
+プロローグ早送りと戦闘スキップを統合。戦闘確認で新しくXを押すと演出を省略し、Aは通常戦闘。プロローグはR保持で約6倍。
 
-[プロローグ試験版のDriveフォルダ](https://drive.google.com/drive/folders/1wjSZ-Y45O5hIZuGp6vhTFwMcDPGfkbXU)・[配布識別情報](manifests/prologue01-drive.json)・[ビルド手順](../reproduction/BUILD_FINAL_PROLOGUE.md)。診断対照600framesのPCMは原版と完全一致。Android実機は未確認。
+通常起動から第34話で動作確認し、同一状態からのX/Aで計算結果・戦闘後のユニット情報が一致した。移動前/移動後攻撃、反撃、防御、回避を比較済み。[解析](analysis/BATTLE_SKIP.md)・[試験](tests/BATTLE_INPUT.md)・[ビルド手順](../reproduction/BUILD_FINAL_BATTLE.md)。Android実機、全ステージ・特殊武器の網羅、専用のマップダメージ表示は残っている。
+
+新しい統合版は [SRWFF_SATURN_BATTLE_SKIP01_TRIAL01（Drive）](https://drive.google.com/drive/folders/1-akpIeElcwYsjHwL932FNwbsLARzTNfr)。[配布識別情報](manifests/battle-skip01-drive.json)にサイズ・ハッシュ・読戻し結果を記録。旧 `PROLOGUE01` は戦闘スキップを含まない。
 
 ## 最初に確認すること
 
