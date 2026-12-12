@@ -2,7 +2,7 @@
 
 ## 最新版：BATTLE_SKIP02_TRIAL01
 
-Xスキップ時にダメージ・MISS・HPバー減少・残りHPを表示し、反撃があれば続けて表示する。[完結編用Drive試験版](https://drive.google.com/drive/folders/1V5eC77BESGlyTCLlITJJNWMTwjBmFPJZ)。[共通実装と確認範囲](../reproduction/BUILD_BATTLE_DISPLAY.md)・[通常起動からの対照結果](manifests/battle-display-cold01.json)。下記BATTLE_SKIP01の記録は表示追加前の履歴。
+Xスキップ時にダメージ・MISS・HPバー減少・残りHPを表示し、反撃があれば続けて表示する。完結編用試験版。[共通実装と確認範囲](../reproduction/BUILD_BATTLE_DISPLAY.md)・[通常起動からの対照結果](manifests/battle-display-cold01.json)。下記BATTLE_SKIP01の記録は表示追加前の履歴。
 
 
 ## 現在地
@@ -11,7 +11,7 @@ Xスキップ時にダメージ・MISS・HPバー減少・残りHPを表示し�
 
 通常起動から第34話で動作確認し、同一状態からのX/Aで計算結果・戦闘後のユニット情報が一致した。移動前/移動後攻撃、反撃、防御、回避を比較済み。[解析](analysis/BATTLE_SKIP.md)・[試験](tests/BATTLE_INPUT.md)・[ビルド手順](../reproduction/BUILD_FINAL_BATTLE.md)。Android実機、全ステージ・特殊武器の網羅、専用のマップダメージ表示は残っている。
 
-新しい統合版は [SRWFF_SATURN_BATTLE_SKIP01_TRIAL01（Drive）](https://drive.google.com/drive/folders/1-akpIeElcwYsjHwL932FNwbsLARzTNfr)。[配布識別情報](manifests/battle-skip01-drive.json)にサイズ・ハッシュ・読戻し結果を記録。旧 `PROLOGUE01` は戦闘スキップを含まない。
+新しい統合版は SRWFF_SATURN_BATTLE_SKIP01_TRIAL01。[配布識別情報](manifests/battle-skip01-drive.json)にサイズ・ハッシュ・読戻し結果を記録。旧 `PROLOGUE01` は戦闘スキップを含まない。
 
 ## 最初に確認すること
 
